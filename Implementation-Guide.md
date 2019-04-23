@@ -1,3 +1,7 @@
+# Authentication 
+* `API Key` for search and preview download
+* `oAuth2` for access to the licensed content
+
 # Backend Endpoints
 
 * Server to server image upload
