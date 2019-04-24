@@ -1,1 +1,1 @@
-![Image 4-24-19 at 2 17 PM 2](https://user-images.githubusercontent.com/5603216/56687727-90190180-669c-11e9-8b7e-4ef3b213a12f.JPG)
+![AdobeStockIntegration-Flow](https://user-images.githubusercontent.com/5603216/56688157-92c82680-669d-11e9-846c-90248a868d98.png)
