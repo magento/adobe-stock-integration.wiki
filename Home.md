@@ -10,11 +10,11 @@ The integration will be implemented via public AdobeStock API and Adobe login wi
 # Scope
 ![AdobeStockIntegration-Flow](https://user-images.githubusercontent.com/5603216/56688157-92c82680-669d-11e9-846c-90248a868d98.png)
 
-Preconditions:
+**Preconditions:**
 1. User's logged into Magento Admin
 2. User opened Magento Media Gallery
 
-Use Cases:
+**Use Cases:**
 1. User searches for stock images
 2. User views image details
 3. User downloads watermarked image preview into Magento Media Gallery
@@ -22,3 +22,6 @@ Use Cases:
 5. User licenses previously uploaded watermarked image preview
 
  
+# UI Prototype
+<img width="1208" alt="UI Prototype" src="https://user-images.githubusercontent.com/5603216/56690476-27815300-66a3-11e9-9127-e510dca7a9dd.png">
+
