@@ -1,6 +1,6 @@
 # Story
 
-As a Merchant, I want to access and browse Adobe stock images inside Magento Admin Panel through the fully integrated business friendly user interface. Images include photos and illustrations.
+As a *Merchant*, I want to access and browse Adobe stock images inside Magento Admin Panel through the fully integrated business friendly user interface. Images include photos and illustrations.
 
 # Business Value
 
