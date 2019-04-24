@@ -1,1 +1,11 @@
+
+# Vision
+Enable merchants to add high quality stock images to the website content without leaving Magento Admin to simplify their creative process and streamline workflow
+
+# Overview
+Adobe Stock integration provides a searchable interface in the Magento Admin to explore, preview and use stock images inside PageBuilder or WYSIWYG content. Magento Admin user will be able to access Adobe stock from Media Gallery, search for images, save watermarked image preview and try it inside the content. The right fit image can be licensed through Adobe. Watermarked preview images will be replaced with licensed file in media storage and across all CMS content currently using the watermarked preview.
+
+The integration will be implemented via public AdobeStock API and Adobe login with IMS.
+
+# Scope
 ![AdobeStockIntegration-Flow](https://user-images.githubusercontent.com/5603216/56688157-92c82680-669d-11e9-846c-90248a868d98.png)
