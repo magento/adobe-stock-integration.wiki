@@ -16,5 +16,19 @@ Phase 3 - **Replace watermarked preview with licensed image**
 
 # Phase 1 
 
-
-
+![AdobeStockSequense-2](https://user-images.githubusercontent.com/5603216/56696198-c52f4f00-66b0-11e9-9ae0-974f834a2ff6.png)
+!
+## Stories
+ * User accesses stock images from Magento Admin
+*  User searches images by keywords
+*  User filters images by type
+*  User filters images by orientation
+* User filters images by price
+* User filters safe content images
+* User filters isolated image only
+* User filters images by image color
+* User chooses number of images to display on the page
+* User sorts the order of images in the grid
+* User views the image details
+* User navigates to next/previous image from the currently viewed
+* User saves image preview 
