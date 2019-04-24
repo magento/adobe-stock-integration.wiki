@@ -1,3 +1,4 @@
+
 Phase 1 - **Search and upload watermarked preview**
 1. Image search GUI in Magento Admin
 2. Image Search API
@@ -13,7 +14,7 @@ Phase 3 - **Replace watermarked preview with licensed image**
 2. License preview image
 3. Replace preview with licensed copy in Media Storage and content pages
 
-
+# Phase 1 
 
 
 
