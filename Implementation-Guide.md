@@ -1,5 +1,5 @@
 # Authentication 
-* `API Key` for search and preview download. [How to configure](https://www.adobe.io/authentication/auth-methods.html#!AdobeDocs/adobeio-auth/master/AuthenticationOverview/APIKeyIntegration.md)
+* `API Key` should be enought for images search and preview download. [How to configure](https://www.adobe.io/authentication/auth-methods.html#!AdobeDocs/adobeio-auth/master/AuthenticationOverview/APIKeyIntegration.md)
 * `oAuth2` for access to the licensed content. [Documentation](https://www.adobe.io/authentication/auth-methods.html#!AdobeDocs/adobeio-auth/master/OAuth/OAuth.md)
 
 # Backend Endpoints
@@ -7,8 +7,31 @@
 * Server to server image upload
 It should be possible to upload an image from the URL (that's how's preview working)
 
+```
+interface UploadImagePreviewInterface
+{
+    /**
+     * @param string $url
+     * @param ImageMetadataInterface $imageMetadata
+     * @return bool
+     */
+    public function execute(string $url, ImageMetadataInterface $imageMetadata) : bool;
+}
+```
+
 * Upload image from base64 encoded string
 Provide the ability to upload an image from base64 encoded string (licensed image upload)
+```
+interface UploadLicensedImageInterface
+{
+    /**
+     * @param string $encodedImage
+     * @param ImageMetadataInterface $imageMetadata
+     * @return bool
+     */
+    public function execute(string $encodedImage, ImageMetadataInterface $imageMetadata) : bool;
+}
+```
 
 # Configuration 
 * `x-api-key` - required field for any request (can be obtained from the Adobe integration configuration)
