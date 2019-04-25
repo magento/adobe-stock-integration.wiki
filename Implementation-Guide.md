@@ -34,6 +34,7 @@ interface UploadLicensedImageInterface
 ```
 
 # Configuration 
+To make at least search requests Adobe integration should be created. Provided API access information should be stored in Magento via standard configuration framework.  
 * `x-api-key` - required field for any request (can be obtained from the Adobe integration configuration)
 * `x-Product` - can be obtained from the Adobe integration configuration (integration name)
 
