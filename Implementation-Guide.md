@@ -64,4 +64,7 @@ Consider storing as much info as we can to simplify further features development
 | title | Asset's title | string |
 
 
+# Backend UI 
+* Usage of Magento UI component is mandatory for the project. 
+* Adobe Stock Image Integration should be implemented as default Magento slide out panel. 
 
