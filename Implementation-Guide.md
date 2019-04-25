@@ -16,6 +16,6 @@ Provide the ability to upload an image from base64 encoded string (licensed imag
 
 # Storage
 Consider storing as much info as we can to simplify further features development.
-* `stock id` - for replace image feature
-* `title` - can be used for the image alt attribute
-* `category id` and `category name` to search similar images
+Name|Description|Type
+category{id}| information about the category assigned to the asset|int|
+category{name}| information about the category assigned to the asset|string|
