@@ -20,7 +20,7 @@ Phase 3 - **Replace watermarked preview with licensed image**
 !
 ## Stories
  * [User accesses stock images from Magento Admin](https://github.com/magento/adobe-stock-integration/wiki/User-accesses-stock-images-from-Magento-Admin)
-*  User searches images by keywords
+*  [User searches images by keywords](https://github.com/magento/adobe-stock-integration/wiki/User-searches-stock-images-by-keywords)
 * User views the image details
 * User saves image preview 
 *  User filters images by type
