@@ -1,6 +1,6 @@
 # Authentication 
-* `API Key` for search and preview download
-* `oAuth2` for access to the licensed content
+* `API Key` for search and preview download. [How to configure](https://www.adobe.io/authentication/auth-methods.html#!AdobeDocs/adobeio-auth/master/AuthenticationOverview/APIKeyIntegration.md)
+* `oAuth2` for access to the licensed content. [Documentation](https://www.adobe.io/authentication/auth-methods.html#!AdobeDocs/adobeio-auth/master/OAuth/OAuth.md)
 
 # Backend Endpoints
 
@@ -13,7 +13,6 @@ Provide the ability to upload an image from base64 encoded string (licensed imag
 # Configuration 
 * `x-api-key` - required field for any request (can be obtained from the Adobe integration configuration)
 * `x-Product` - can be obtained from the Adobe integration configuration (integration name)
-* `image width` and `image height` - can be changed to optimize files size
 
 # Storage
 Consider storing as much info as we can to simplify further features development.
