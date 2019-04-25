@@ -15,6 +15,7 @@ Provide the ability to upload an image from base64 encoded string (licensed imag
 * `x-Product` - can be obtained from the Adobe integration configuration (integration name)
 
 # Storage
+In order to implement replace preview to licensed image functionality, we should store information about the uploaded image. 
 Consider storing as much info as we can to simplify further features development.
 
 | Name | Description | Type |
