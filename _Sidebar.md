@@ -7,6 +7,6 @@
 * [User searches stock images by keywords](https://github.com/magento/adobe-stock-integration/wiki/User-searches-stock-images-by-keywords)
 
 5. Technical Designs
-* [Module Structure](https://github.com/magento/adobe-stock-integration/wiki/Implementation-Guide)
-* [Image Upload API](https://github.com/magento/adobe-stock-integration/wiki/Implementation-Guide)
-* [Service Contracts](https://github.com/magento/adobe-stock-integration/wiki/Implementation-Guide)
+* [Module Structure](https://github.com/magento/adobe-stock-integration/wiki/Module-Structure)
+* [Image Upload API](https://github.com/magento/adobe-stock-integration/wiki/Image-Upload-API)
+* [Service Contracts](https://github.com/magento/adobe-stock-integration/wiki/Service-Contracts)
