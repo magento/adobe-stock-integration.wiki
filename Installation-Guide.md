@@ -4,25 +4,25 @@ To provide the ability to develop the project locally we introduced flow that ca
 
 #  Set Up
 
-1.  📙 [Magento git repository](https://github.com/magento/magento2) is cloned and `2.3-develop` branch is checked out. Checking out any `2.3` release tags should work fine as well.
+1.  [Magento git repository](https://github.com/magento/magento2) is cloned and `2.3-develop` branch is checked out. Checking out any `2.3` release tags should work fine as well.
 
     ```bash
     git clone git@github.com:magento/magento2.git .
     ```
 
-2.  🆕 Create `ext` directory in the root directory of Magento:
+2.  Create `ext` directory in the root directory of Magento:
 
     ```bash
     mkdir ext
     ```
 
-3.  ⬇️ Git clone the [`aep-launch`](git@github.com:magento/aep-launch.git) repository into the appropriate directory inside `ext`:
+3.  Git clone the [`aep-launch`](git@github.com:magento/aep-launch.git) repository into the appropriate directory inside `ext`:
 
     ```bash
     git clone git@github.com:magento/adobe-stock-integration.git ext/magento/stock-integration
     ```
 
-3.  🔧Update Composer settings for the project to allow a better development workflow:
+3.  Update Composer settings for the project to allow a better development workflow:
     * `minimum-stability` for packages is updated to `dev` value. This allows to install development modules:
 
             composer config minimum-stability dev
@@ -30,13 +30,13 @@ To provide the ability to develop the project locally we introduced flow that ca
 
             composer config repositories.ext path "./ext/*/*/*"
 
-5.  🎉Finally, install the `adobe-stock-integration` metapackage:
+5.  Finally, install the `adobe-stock-integration` metapackage:
 
     ```bash
     composer require magento/adobe-stock-integration
     ```
 
-✅ At this point, all of the `adobe-stock-integration` modules are symlinked to `vendor` directory, which allows both running Magento installation with additional modules and development using the git workflow.
+At this point, all of the `adobe-stock-integration` modules are symlinked to `vendor` directory, which allows both running Magento installation with additional modules and development using the git workflow.
 
 ## Setting up Git workflow
 In order to improve Developer Experience when working with this repository structure, a few additional items may be configured:
