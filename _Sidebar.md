@@ -10,3 +10,4 @@
    * [Module Structure](https://github.com/magento/adobe-stock-integration/wiki/Module-Structure)
    * [Image Upload API](https://github.com/magento/adobe-stock-integration/wiki/Image-Upload-API)
    * [Service Contracts](https://github.com/magento/adobe-stock-integration/wiki/Service-Contracts)
+   * [Adobe Stock Image Search Design](https://github.com/magento/adobe-stock-integration/wiki/Adobe-Stock-Image-Search-Design)
