@@ -1,3 +1,6 @@
+#  Overview
+The current repository contains modules that belong to Adobe Stock Integration functionality only. 
+To provide the ability to develop the project locally we introduced flow that can help the external developers work with it. 
 
 #  Set Up
 
