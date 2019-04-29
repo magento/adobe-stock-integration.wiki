@@ -3,13 +3,13 @@
 2. [Implementation Guide](https://github.com/magento/adobe-stock-integration/wiki/Implementation-Guide)
 3. [Project Roadmap](https://github.com/magento/adobe-stock-integration/wiki/Adobe-Stock-Image-Integration-Roadmap)
 4. User Stories
-   * [User accesses stock images from Magento Admin](https://github.com/magento/adobe-stock-integration/wiki/User-accesses-stock-images-from-Magento-Admin)
-   * [User searches stock images by keywords](https://github.com/magento/adobe-stock-integration/wiki/User-searches-stock-images-by-keywords)
-   * [User saves image preview](https://github.com/magento/adobe-stock-integration/wiki/User-saves-image-preview)
-   * [User views the image details](https://github.com/magento/adobe-stock-integration/wiki/User-views-the-image-details)
+ * [User accesses stock images from Magento Admin](https://github.com/magento/adobe-stock-integration/wiki/User-accesses-stock-images-from-Magento-Admin)
+ * [User searches stock images by keywords](https://github.com/magento/adobe-stock-integration/wiki/User-searches-stock-images-by-keywords)
+ * [User saves image preview](https://github.com/magento/adobe-stock-integration/wiki/User-saves-image-preview)
+ * [User views the image details](https://github.com/magento/adobe-stock-integration/wiki/User-views-the-image-details)
 
 5. Technical Designs
-   * [Module Structure](https://github.com/magento/adobe-stock-integration/wiki/Module-Structure)
-   * [Image Upload API](https://github.com/magento/adobe-stock-integration/wiki/Image-Upload-API)
-   * [Service Contracts](https://github.com/magento/adobe-stock-integration/wiki/Service-Contracts)
-   * [Search Design](https://github.com/magento/adobe-stock-integration/wiki/Adobe-Stock-Image-Search-Design)
+ * [Module Structure](https://github.com/magento/adobe-stock-integration/wiki/Module-Structure)
+ * [Image Upload API](https://github.com/magento/adobe-stock-integration/wiki/Image-Upload-API)
+ * [Service Contracts](https://github.com/magento/adobe-stock-integration/wiki/Service-Contracts)
+ * [Search Design](https://github.com/magento/adobe-stock-integration/wiki/Adobe-Stock-Image-Search-Design)
