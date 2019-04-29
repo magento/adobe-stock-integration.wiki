@@ -24,3 +24,14 @@ In order to provide more accurate search results should be the ability to modify
 | nb_downloads | In descending order by the number of downloads by all users since the asset was added to Adobe Stock. | 
 | undiscovered | Starting with assets that have not commonly been viewed or downloaded. |
 
+# Service Contract 
+```
+interface ImageListInterface
+{
+    /**
+     * @param SearchCriteriaInterface $searchCriteria
+     * @return SearchResultsInterface
+     */
+    public function execute(SearchCriteriaInterface $searchCriteria) : SearchResultsInterface;
+}
+```
