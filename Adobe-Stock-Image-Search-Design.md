@@ -16,3 +16,11 @@ In order to provide more accurate search results should be the ability to modify
 | Price | premium | Standard or premium (more expensive) images | include Premium (default); standard |
 
 # Sorting
+| Parameter | Description |
+| ------------- | ------------- |
+| relevance (default) | How closely it matches your search request, closest matches first. | 
+| creation | Creation date in descending order (newest first). | 
+| popularity | In descending order by the number of views by all users. | 
+| nb_downloads | In descending order by the number of downloads by all users since the asset was added to Adobe Stock. | 
+| undiscovered | Starting with assets that have not commonly been viewed or downloaded. |
+
