@@ -6,7 +6,7 @@
 In order to provide more accurate search results should be the ability to modify the following search criteria: 
 
 | Name | Parameter Name | Description | Values |
-| ------------- | ------------- | ------------- |
+| ------------- | ------------- | ------------- | ------------- |
 | X per page | limit | Number of images per page | 32 (default); 64 |
 | Image type | content_type | Asset type to display | all (default); photo; Illustration |
 
