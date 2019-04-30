@@ -23,7 +23,7 @@ The module integrates a UI into Magento media gallery UI and contains:
 Apart from the basic Magento module structure and tests, the module includes:
 
 * `view` directory containing layout and ui_component XML files, dynamic and static presentation layer files
-* `Ui` directory containing PHP implementation of necessary UI components
+* `Ui` namespacee containing PHP implementation of necessary UI components
 
 ## Dependencies
 
@@ -40,8 +40,8 @@ Provides Magento API for interaction with Adobe Stock API and Magento media gall
 
 Apart from the basic Magento module structure and tests, the module includes:
 
-* `Api` directory containing granular interfaces for each necessary operation with Adobe Stock API and Magento images and metadata storage
-  * `Api\Data` directory containing data interfaces describing entities
+* `Api` namespace containing granular interfaces for each necessary operation with Adobe Stock API and Magento images and metadata storage
+  * `Api\Data` namespace containing data interfaces describing entities
 * WebAPI declaration
 
 ## Dependencies
@@ -58,8 +58,8 @@ Provides an implementation for `module-adobe-stock-image-api` interfaces
 
 Apart from the basic Magento module structure and tests, the module includes:
 
-* `Setup` directory containing all necessary setup scripts
-* `Model` directory containing the implementation of `module-adobe-stock-image-api` interfaces
+* `Setup` namespace containing all necessary setup scripts
+* `Model` namespace containing the implementation of `module-adobe-stock-image-api` interfaces
 
 ## Dependencies
 
