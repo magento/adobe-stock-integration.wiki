@@ -20,7 +20,7 @@
 | thumbnail_width         | thumbnail_width       | int       |                                     |
 | thumbnail_height        | thumbnail_height      | int       |                                     |
 | media_type_id           | media_type_id         | int       |                                     |
-| vector_type             | vector_type           | ?? (null) |                                     |
+| vector_type             | vector_type           | string    |                                     |
 | content_type            | content_type          | string    |                                     |
 | adobe_stock_category_id | N/A                   | int       | Foreign key to category table       |
 | stock_id                | stock_id              | string    |                                     |
