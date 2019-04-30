@@ -1,1 +1,64 @@
-Module Structure
+# Modules
+
+Magento Adobe Stock Integration modules are provided via `magento/adobe-stock-integration` metapackage that contains:
+* `magento/module-adobe-stock-image-api` module responsible for the moduel api declaration
+* `magento/module-adobe-stock-image` module responsible for the api implementation
+* `magento/module-adobe-stock-image-admin-ui` module responsible for the admin panel UI implementation
+
+# module-adobe-stock-image-admin-ui
+
+## Responsibility
+
+The module integrates a UI into Magento media gallery UI and contains:
+* a slider window with an image grid UI component including search field, filters and pagination
+* image preview screen with the *controls* to save the preview or licensed version of the image to Magento media gallery
+* Controls displaying the Adobe Stock authentication status and basic Adobe Stock profile information
+
+## Contents
+
+Apart from the basic Magento module structure and tests, the module includes:
+
+* `view` directory containing layout and ui_component XML files, dynamic and static presentation layer files
+* `Ui` directory containing PHP implementation of necessary UI components
+
+## Dependencies
+
+* `magento/module-adobe-stock-image-api`
+* `magento/module-ui`
+
+# module-adobe-stock-image-api
+
+## Responsibility
+
+Provides Magento API for interaction with Adobe Stock API and Magento media gallery
+
+## Contents
+
+Apart from the basic Magento module structure and tests, the module includes:
+
+* `Api` directory containing granular interfaces for each necessary operation with Adobe Stock API and Magento images and metadata storage
+  * `Api\Data` directory containing data interfaces describing entities
+* WebAPI declaration
+
+## Dependencies
+
+* `magento/framework` only
+
+# module-adobe-stock-image
+
+## Responsibility
+
+Provides an implementation for `module-adobe-stock-image-api` interfaces
+
+## Contents
+
+Apart from the basic Magento module structure and tests, the module includes:
+
+* `Setup` directory containing all necessary setup scripts
+* `Model` directory containing the implementation of `module-adobe-stock-image-api` interfaces
+
+## Dependencies
+
+* `magento/module-adobe-stock-image-api`
+
+
