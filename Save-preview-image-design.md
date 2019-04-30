@@ -7,7 +7,8 @@
 | Field                   | Search Response Field | Data Type | Description                         |
 |-------------------------|-----------------------|-----------|-------------------------------------|
 | id                      | N/A                   | int       | Internal Id                         |
-| media_gallery_id        | id                    | int       | Foreign key to media gallery table  |
+| media_gallery_id        | N/A                   | int       | Foreign key to media gallery table  |
+| is_licensed             | N/A                   | int       | Is image licensed and downloaded    |
 | adobe_stock_id          | id                    | int       |                                     |
 | title                   | title                 | string    |                                     |
 | width                   | width                 | int       | licensed width                      |
