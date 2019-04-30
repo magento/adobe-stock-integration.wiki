@@ -20,7 +20,7 @@
 | thumbnail_width         | thumbnail_width       | int       |                                     |
 | thumbnail_height        | thumbnail_height      | int       |                                     |
 | media_type_id           | media_type_id         | int       |                                     |
-| vector_type             | vector_type           | string|null | If the file is a vector indicates if its a "svg" or a ai/eps (reported as * "zip"). |
+| vector_type             | vector_type           | string\|null | If the file is a vector indicates if its a "svg" or a ai/eps (reported as * "zip"). |
 | content_type            | content_type          | string    |                                     |
 | adobe_stock_category_id | N/A                   | int       | Foreign key to category table       |
 | stock_id                | stock_id              | string    |                                     |
