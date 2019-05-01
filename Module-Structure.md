@@ -9,6 +9,42 @@ Magento Adobe Stock Integration modules are provided via `magento/adobe-stock-in
  <img alt="Modules structure" width="400" src="https://user-images.githubusercontent.com/2028541/56962886-79b4ef00-6b4f-11e9-8c53-8313807346a7.png">
 </p>
 
+# module-adobe-integration-api
+
+## Responsibility
+
+Provides Magento API for general interaction with Adobe Stock API
+
+## Contents
+
+Apart from the basic Magento module structure and tests, the module includes:
+
+* `Api` namespace containing granular interfaces for each necessary operation with Adobe Stock API
+  * `Api\Data` namespace containing data interfaces describing entities
+* WebAPI declaration
+
+## Dependencies
+
+* `magento/framework` only
+
+# module-adobe-stock-integration
+
+## Responsibility
+
+Provides an implementation for `module-adobe-stock-integration-api` interfaces
+
+## Contents
+
+Apart from the basic Magento module structure and tests, the module includes:
+
+* `Setup` namespace containing all necessary setup scripts
+* `Model` namespace containing the implementation of `module-adobe-stock-integration-api` interfaces
+
+## Dependencies
+
+* `magento/module-adobe-stock-integration-api`
+* `adobe/stock-api-libphp`
+
 # module-adobe-stock-image-admin-ui
 
 ## Responsibility
@@ -28,6 +64,7 @@ Apart from the basic Magento module structure and tests, the module includes:
 ## Dependencies
 
 * `magento/module-adobe-stock-image-api`
+* `magento/module-adobe-stock-integration-api`
 * `magento/module-ui`
 
 # module-adobe-stock-image-api
