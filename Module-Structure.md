@@ -1,8 +1,10 @@
 # Modules
 
 Magento Adobe Stock Integration modules are provided via `magento/adobe-stock-integration` metapackage that contains:
-* `magento/module-adobe-stock-image-api` module responsible for the moduel api declaration
-* `magento/module-adobe-stock-image` module responsible for the api implementation
+* `magento/module-adobe-stock-integration-api` module responsible for the general api declaration
+* `magento/module-adobe-stock-integration` module responsible for the general api implementation
+* `magento/module-adobe-stock-image-api` module responsible for the image api declaration
+* `magento/module-adobe-stock-image` module responsible for the image api implementation
 * `magento/module-adobe-stock-image-admin-ui` module responsible for the admin panel UI implementation
 
 <p align="center">
