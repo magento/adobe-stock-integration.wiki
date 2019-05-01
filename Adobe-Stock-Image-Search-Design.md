@@ -24,7 +24,9 @@ In order to provide more accurate search results should be the ability to modify
 | nb_downloads | In descending order by the number of downloads by all users since the asset was added to Adobe Stock. | 
 | undiscovered | Starting with assets that have not commonly been viewed or downloaded. |
 
-# Service Contract 
+# Service Contracts 
+
+Image list interface
 ```
 interface ImageListInterface
 {
@@ -35,3 +37,31 @@ interface ImageListInterface
     public function execute(SearchCriteriaInterface $searchCriteria) : SearchResultsInterface;
 }
 ```
+
+Parameter interface
+```
+interface ParameterInterface
+{
+    /**
+     * @param $value
+     * @param StockApiRequest $request
+     * @return bool
+     */
+    public function execute($value, StockApiRequest $request) : bool;
+}
+```
+
+Filter interface
+```
+interface FilterInterface
+{
+    /**
+     * @param $value
+     * @param StockApiRequest $request
+     * @return bool
+     */
+    public function execute($value, StockApiRequest $request) : bool;
+}
+```
+
+
