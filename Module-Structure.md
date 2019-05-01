@@ -11,7 +11,7 @@ Magento Adobe Stock Integration modules are provided via `magento/adobe-stock-in
  <img alt="Modules structure" width="400" src="https://user-images.githubusercontent.com/2028541/56962886-79b4ef00-6b4f-11e9-8c53-8313807346a7.png">
 </p>
 
-# module-adobe-integration-api
+# module-adobe-stock-integration-api
 
 ## Responsibility
 
