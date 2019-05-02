@@ -1,4 +1,4 @@
-![PreviewApi](https://user-images.githubusercontent.com/11355520/56928948-f5566380-6a9d-11e9-8991-f70758f86eb0.png)
+![PreviewApi](https://user-images.githubusercontent.com/11355520/57097184-af3b1300-6cdc-11e9-8cac-0c68afabe78e.png)
 
 # Image Metadata Storage
 
