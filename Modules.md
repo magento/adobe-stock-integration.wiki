@@ -103,6 +103,5 @@ Apart from the basic Magento module structure and tests, the module includes:
 ## Dependencies
 
 * `magento/module-adobe-stock-image-api`
+* `magento/module-media-storage`
 * `adobe/stock-api-libphp`
-
-
