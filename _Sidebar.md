@@ -9,7 +9,7 @@
   * [User views the image details](https://github.com/magento/adobe-stock-integration/wiki/User-views-the-image-details)
 
 5. Technical Designs
-  * [Module Structure](https://github.com/magento/adobe-stock-integration/wiki/Module-Structure)
+  * [Modules](https://github.com/magento/adobe-stock-integration/wiki/Modules)
   * [WIP: Image Upload API](https://github.com/magento/adobe-stock-integration/wiki/Image-Upload-API)
   * [WIP: Service Contracts](https://github.com/magento/adobe-stock-integration/wiki/Service-Contracts)
   * [Search Design](https://github.com/magento/adobe-stock-integration/wiki/Adobe-Stock-Image-Search-Design)
