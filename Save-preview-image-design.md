@@ -1,11 +1,11 @@
 ![PreviewApi](https://user-images.githubusercontent.com/11355520/57097184-af3b1300-6cdc-11e9-8cac-0c68afabe78e.png)
 
-# Image Metadata Storage
+## Image Metadata Storage
 
 In order to implement replace preview to licensed image functionality, we should store information about the uploaded image. 
 Consider storing as much info as we can to simplify further features development.
 
-## adobe_stock_image table
+### adobe_stock_image table
 
 | Field            | API Field        | Data Type    | Description                                              |
 |------------------|------------------|--------------|----------------------------------------------------------|
@@ -33,7 +33,7 @@ Consider storing as much info as we can to simplify further features development
 | created_at       | N/A              | string       |                                                          |
 | updated_at       | N/A              | string       |                                                          |
 
-## adobe_stock_image_category table
+### adobe_stock_image_category table
 
 | Field    | Search Response Field | Data Type | Description |
 |----------|-----------------------|-----------|-------------|
@@ -41,21 +41,21 @@ Consider storing as much info as we can to simplify further features development
 | adobe_id | category.id           | int       |             |
 | name     | category.name         | string    |             |
 
-## adobe_stock_image_keyword table
+### adobe_stock_image_keyword table
 
 | Field      | Data Type | Description                              |
 |------------|-----------|------------------------------------------|
 | image_id   | int       | Foreign key adobe_stock_image.id         |
 | keyword_id | int       | Foreign key adobe_stock_image_keyword.id |
 
-## adobe_stock_image_keyword table
+### adobe_stock_image_keyword table
 
 | Field    | API Field             | Data Type | Description |
 |----------|-----------------------|-----------|-------------|
 | id       | N/A                   | int       | primary key |
 | keyword  | keywords              | string    |             | 
 
-## adobe_stock_image_cereator table
+### adobe_stock_image_cereator table
 
 | Field        | API Field             | Data Type | Description           |
 |--------------|-----------------------|-----------|-----------------------|
@@ -63,16 +63,21 @@ Consider storing as much info as we can to simplify further features development
 | adobe_id     | creator_id            | int       |                       | 
 | creator_name | creator_name          | string    | Asset creator's name  |
 
-## adobe_stock_media_type table
+### adobe_stock_media_type table
 
 | Field         | API Field             | Data Type | Description           |
 |---------------|-----------------------|-----------|-----------------------|
 | id            | N/A                   | int       | primary key           |
 | media_type_id | media_type_id         | int       | adobe assets type     |
 
-## adobe_stock_premium_level table
+### adobe_stock_premium_level table
 
 | Field            | API Field             | Data Type | Description           |
 |------------------|-----------------------|-----------|-----------------------|
 | id               | N/A                   | int       | primary key           |
 | premium_level_id | premium_level_id      | int       |                       |
+
+
+## Service Contracts 
+
+Preview save API service contracts details available on the [Application Service Contracts](https://github.com/magento/adobe-stock-integration/wiki/Service-Contracts#image-preview-save) page
