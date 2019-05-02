@@ -1,8 +1,8 @@
-# Overview
+## Overview
 
 ![SearchApi](https://user-images.githubusercontent.com/11355520/57097491-7c454f00-6cdd-11e9-9c07-74dfd3d530f9.png)
 
-# Search Parameters
+## Search Parameters
 In order to provide more accurate search results should be the ability to modify the following search criteria: 
 
 | Name | Parameter Name | Description | Values |
@@ -15,7 +15,7 @@ In order to provide more accurate search results should be the ability to modify
 | Image color | colors | Images that have specific color | HEX | 
 | Price | premium | Standard or premium (more expensive) images | include Premium (default); standard |
 
-# Sorting
+## Sorting
 | Parameter | Description |
 | ------------- | ------------- |
 | relevance (default) | How closely it matches your search request, closest matches first. | 
@@ -24,7 +24,7 @@ In order to provide more accurate search results should be the ability to modify
 | nb_downloads | In descending order by the number of downloads by all users since the asset was added to Adobe Stock. | 
 | undiscovered | Starting with assets that have not commonly been viewed or downloaded. |
 
-# Service Contracts 
+## Service Contracts 
 
 Search API service contracts details available on the [Application Service Contracts](https://github.com/magento/adobe-stock-integration/wiki/Service-Contracts#search-api) page
 
