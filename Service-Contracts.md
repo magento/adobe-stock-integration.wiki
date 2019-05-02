@@ -37,3 +37,5 @@ interface FilterInterface
     public function execute($value, StockApiRequest $request) : bool;
 }
 ```
+
+## Image Preview Save
