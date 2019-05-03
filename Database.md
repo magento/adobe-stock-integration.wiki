@@ -9,14 +9,14 @@ TBD
 
 ## Fields details
 
-### adobe_stock_image table
+### adobe_stock_asset table
 
 | Field            | API Field        | Data Type    | Description                                              |
 |------------------|------------------|--------------|----------------------------------------------------------|
 | id               | N/A              | int          | primary key                                              |
+| media_type_id    | N/A              | int          | Foreign key adobe_stock_media_type.id                    |
 | category_id      | N/A              | int          | Foreign key adobe_stock_image_category.id                |
 | creator_id       | creator_id       | int          | Foreign key adobe_stock_image_creator.id                 |
-| media_type_id    | N/A              | int          | Foreign key adobe_stock_media_type.id                    |
 | premium_level_id | N/A              | int          | Foreign key adobe_stock_premium_level.id                 |
 | path             | N/A              | int          | Filesystem image path (relative to media directory root) |
 | adobe_id         | id               | int          | Asset's unique identifier on adobe stock side            |
@@ -37,7 +37,7 @@ TBD
 | created_at       | N/A              | string       |                                                          |
 | updated_at       | N/A              | string       |                                                          |
 
-### adobe_stock_image_category table
+### adobe_stock_category table
 
 | Field    | Search Response Field | Data Type | Description |
 |----------|-----------------------|-----------|-------------|
@@ -45,21 +45,21 @@ TBD
 | adobe_id | category.id           | int       |             |
 | name     | category.name         | string    |             |
 
-### adobe_stock_image_keyword table
+### adobe_stock_asset_keyword table
 
 | Field      | Data Type | Description                              |
 |------------|-----------|------------------------------------------|
-| image_id   | int       | Foreign key adobe_stock_image.id         |
+| asset_id   | int       | Foreign key adobe_stock_image.id         |
 | keyword_id | int       | Foreign key adobe_stock_image_keyword.id |
 
-### adobe_stock_image_keyword table
+### adobe_stock_keyword table
 
 | Field    | API Field             | Data Type | Description |
 |----------|-----------------------|-----------|-------------|
 | id       | N/A                   | int       | primary key |
 | keyword  | keywords              | string    |             | 
 
-### adobe_stock_image_cereator table
+### adobe_stock_asset_creator table
 
 | Field        | API Field             | Data Type | Description           |
 |--------------|-----------------------|-----------|-----------------------|
@@ -73,6 +73,7 @@ TBD
 |---------------|-----------------------|-----------|-----------------------|
 | id            | N/A                   | int       | primary key           |
 | media_type_id | media_type_id         | int       | adobe assets type     |
+| name          | name                  | string    | assets type name      |
 
 ### adobe_stock_premium_level table
 
@@ -80,3 +81,4 @@ TBD
 |------------------|-----------------------|-----------|-----------------------|
 | id               | N/A                   | int       | primary key           |
 | premium_level_id | premium_level_id      | int       |                       |
+| name             | name                  | string    | premium level name    |
