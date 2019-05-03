@@ -5,7 +5,7 @@ Consider storing as much info as we can to simplify further features development
 
 ## Database Schema
 
-TBD
+![Database Schema](https://user-images.githubusercontent.com/2028541/57133561-13241100-6d9b-11e9-9807-b32abd1236e4.png)
 
 ## Fields details
 
