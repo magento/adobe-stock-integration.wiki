@@ -8,7 +8,7 @@ Magento Adobe Stock Integration modules are provided via `magento/adobe-stock-in
 * `magento/module-adobe-stock-image-admin-ui` module responsible for the admin panel UI implementation
 
 <p align="center">
- <img alt="Modules structure" width="600" src="https://user-images.githubusercontent.com/2028541/57131682-10262200-6d95-11e9-84e3-da2a1dd83caa.png">
+ <img alt="Modules structure" width="600" src="https://user-images.githubusercontent.com/2028541/57133879-2be0f680-6d9c-11e9-82ec-0cd2d2cbc3a3.png">
 </p>
 
 # module-adobe-stock-api
