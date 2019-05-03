@@ -72,7 +72,7 @@ TBD
 | Field         | API Field             | Data Type | Description           |
 |---------------|-----------------------|-----------|-----------------------|
 | id            | N/A                   | int       | primary key           |
-| media_type_id | media_type_id         | int       | adobe assets type     |
+| adobe_id      | media_type_id         | int       | adobe assets type     |
 | name          | name                  | string    | assets type name      |
 
 ### adobe_stock_premium_level table
@@ -80,5 +80,5 @@ TBD
 | Field            | API Field             | Data Type | Description           |
 |------------------|-----------------------|-----------|-----------------------|
 | id               | N/A                   | int       | primary key           |
-| premium_level_id | premium_level_id      | int       |                       |
+| adobe_id         | premium_level_id      | int       |                       |
 | name             | name                  | string    | premium level name    |
