@@ -1,4 +1,8 @@
-## Image Metadata Storage
+# Adobe Stock User Profile information storage
+
+TBD
+
+# Image Metadata Storage
 
 In order to implement replace preview to licensed image functionality, we should store information about the uploaded image.
 
