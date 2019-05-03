@@ -1,18 +1,35 @@
-# Adobe Stock User Profile information storage
+# Database Schema
 
-TBD
+## Adobe Stock User Profile
 
-# Image Metadata Storage
+![Adobe Stock User Profile DB](https://user-images.githubusercontent.com/2028541/57143290-72dbe580-6db6-11e9-97ef-7beb6095f7bf.png)
+
+## Image Metadata Storage
 
 In order to implement replace preview to licensed image functionality, we should store information about the uploaded image.
 
 Consider storing as much information as possible to simplify further features development.
 
-## Database Schema
-
 ![Database Schema](https://user-images.githubusercontent.com/2028541/57133561-13241100-6d9b-11e9-9807-b32abd1236e4.png)
 
-## Fields details
+# Fields details
+
+## Adobe Stock User Profile
+
+### adobe_stock_profile table
+
+The table is populated based on data returned from Adobe authentication callback
+
+| Field               | Search Response Field | Data Type | Description |
+|---------------------|-----------------------|-----------|-------------|
+| id                  | N/A                   | int       | primary key |
+| adobe_id            | userId                | int       |             |
+| admin_user_id       | N/A                   | int       | Foreign key admin_user.user_id |
+| display_name        | displayName           | string    |             |
+| preferred_languages | preferred_languages   | string    | json representation of array of languages |
+| account_type        | account_type          | string    |             |
+
+## Image Metadata Storage
 
 ### adobe_stock_asset table
 
