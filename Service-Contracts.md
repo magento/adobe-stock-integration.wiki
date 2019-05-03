@@ -38,4 +38,15 @@ interface FilterInterface
 }
 ```
 
-## Image Preview Save
+## Image Save
+
+```
+interface ImagePreviewSaveInterface
+{
+    /**
+     * @param int $mediaId
+     * @return bool
+     */
+    public function execute(int $mediaId): bool;
+}
+```
