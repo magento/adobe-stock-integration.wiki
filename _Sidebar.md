@@ -14,4 +14,4 @@
   * [WIP: Service Contracts](https://github.com/magento/adobe-stock-integration/wiki/Service-Contracts)
   * [Search Design](https://github.com/magento/adobe-stock-integration/wiki/Adobe-Stock-Image-Search-Design)
   * [Save Preview Image Design](https://github.com/magento/adobe-stock-integration/wiki/Save-preview-image-design)
-  * [WIP: Image Upload API](https://github.com/magento/adobe-stock-integration/wiki/Image-Upload-API)
+  * [WIP: Save Licensed Image Design](https://github.com/magento/adobe-stock-integration/wiki/Save-Licensed-Image-Design)
