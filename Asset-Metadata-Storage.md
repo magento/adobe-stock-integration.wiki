@@ -1,1 +1,0 @@
-Asset Metadata Storage
