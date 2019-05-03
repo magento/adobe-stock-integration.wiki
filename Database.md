@@ -2,9 +2,13 @@
 
 ## Adobe Stock License Request
 
+A table that is used to store temporary request identifier to map the licensing request to an admin user and track licensing request status.
+
 ![Adobe Stock License Request DB](https://user-images.githubusercontent.com/2028541/57144895-fa772380-6db9-11e9-8767-1b2da2d5c243.png)
 
 ## Adobe Stock User Profile
+
+A table that is used to store Adobe stock user profile details used for personalization and access/refresh tokens to keep the admin user account connected to Adobe stock API.
 
 ![Adobe Stock User Profile DB](https://user-images.githubusercontent.com/2028541/57143290-72dbe580-6db6-11e9-97ef-7beb6095f7bf.png)
 
