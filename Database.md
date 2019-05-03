@@ -1,7 +1,8 @@
 ## Image Metadata Storage
 
-In order to implement replace preview to licensed image functionality, we should store information about the uploaded image. 
-Consider storing as much info as we can to simplify further features development.
+In order to implement replace preview to licensed image functionality, we should store information about the uploaded image.
+
+Consider storing as much information as possible to simplify further features development.
 
 ## Database Schema
 
