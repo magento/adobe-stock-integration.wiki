@@ -8,4 +8,4 @@ Image license and save flow when the user is already logged in to Adobe Stock (a
 
 Image license and save flow when the user is not logged in to Adobe Stock (no access token stored in session)
 
-![Not logged in user image licensing](https://user-images.githubusercontent.com/2028541/57142372-41621a80-6db4-11e9-8327-8ab6d66836de.png)
+![Not logged in user image licensing](https://user-images.githubusercontent.com/2028541/57144608-51302d80-6db9-11e9-82d5-4348033d2256.png)
