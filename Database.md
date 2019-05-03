@@ -1,5 +1,9 @@
 # Database Schema
 
+## Adobe Stock License Request
+
+![Adobe Stock License Request DB](https://user-images.githubusercontent.com/2028541/57144895-fa772380-6db9-11e9-8767-1b2da2d5c243.png)
+
 ## Adobe Stock User Profile
 
 ![Adobe Stock User Profile DB](https://user-images.githubusercontent.com/2028541/57143290-72dbe580-6db6-11e9-97ef-7beb6095f7bf.png)
@@ -13,6 +17,15 @@ Consider storing as much information as possible to simplify further features de
 ![Database Schema](https://user-images.githubusercontent.com/2028541/57133561-13241100-6d9b-11e9-9807-b32abd1236e4.png)
 
 # Fields details
+
+## Adobe Stock License Request
+
+| Field               |  Data Type | Description |
+|---------------------|-----------|-------------|
+| id                  | int       | primary key |
+| admin_user_id       | int       | Foreign key admin_user.user_id |
+| media_id            | int       | Adobe Stock media id identifier|
+| request_id          | string    | Generated unique identifier of the request |
 
 ## Adobe Stock User Profile
 
