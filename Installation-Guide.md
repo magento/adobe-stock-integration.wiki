@@ -60,9 +60,28 @@ In order to improve Developer Experience when working with this repository struc
    git update-index --no-skip-worktree composer.json
    git update-index --no-skip-worktree composer.lock
    ```
+# Alternative Setup via Modman
+
+1.  [Magento git repository](https://github.com/magento/magento2) is cloned and `2.3-develop` branch is checked out. Checking out any `2.3` release tags should work fine as well.
+
+    ```bash
+    git clone git@github.com:magento/magento2.git .
+    ```
+
+2.  Ensure [Module Manger (modman)](https://github.com/colinmollenhour/modman) is installed:
+
+    ```bash
+    brew install modman
+    ```
+
+3.  Clone the Adobe Stock Integration repo from the project root directory via modman - the metapackage will be stored inside the `.modman` directory, module symlinks will be created in `app/code` directory:
+
+    ```bash
+    modman init
+    modman clone git@github.com:magento/adobe-stock-integration.git
+    ```
 
 # Adobe Stock API Setup 
+
 In order to use Adobe API account on the https://console.adobe.io should be created. 
 Create new integration to obtain `x-api-key` and `X-Product` to make requests.  
-
-# 
