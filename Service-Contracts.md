@@ -93,3 +93,17 @@ interface ImageMetadataRepositoryInterface
     public function getList(SearchCriteriaInterface $searchCriteria) : SearchResultsInterface;
 }
 ```
+
+# License asset API
+
+### License asset Interface
+```php
+interface LicenseAssetInterface
+{
+    /**
+     * @param int $mediaId
+     * @return bool
+     */
+    public function execute(int $mediaId): bool;
+}
+```
