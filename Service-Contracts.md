@@ -21,6 +21,8 @@ The interface accepts search criteria object that implements generic framework i
 
 In order to persist images to the Magento gallery, we defined two interfaces that will provide the ability to save image preview and licensed the image to the filesystem. 
 
+Both interfaces are accepting Adobe Stock media id for asset identification and download to the media gallery. 
+
 ### Save Image Preview Interface
 ```php
 interface SaveImagePreviewInterface
@@ -49,28 +51,32 @@ interface SaveLicensedImageInterface
 
 ## Image metadata API
 
+It's required to save image metadata along with image file to implement functionality that's need such data for business logic. 
+
+Proposed interface is a typical repository in Magento to work with entities.
+
 ```php
 interface ImageMetadataRepositoryInterface
 {
     /**
-     * @param DataInterface $entityData
+     * @param ImageMetadataInterface $entityData
      * @return int
      */
-    public function save(MatadataInterface $entityData) : int;
+    public function save(ImageMetadataInterface $entityData) : int;
 
     /**
      * @param int $entityId
-     * @return MatadataInterface
+     * @return ImageMetadataInterface
      */
-    public function get(int $entityId) : MatadataInterface;
+    public function get(int $entityId) : ImageMetadataInterface;
 
     /**
-     * @param MatadataInterface $entityData
+     * @param ImageMetadataInterface $entityData
      * @return void
      * @throws \Magento\Framework\Exception\NoSuchEntityException
      * @throws \Magento\Framework\Exception\CouldNotDeleteException
      */
-    public function delete(MatadataInterface $entityData);
+    public function delete(ImageMetadataInterface $entityData);
 
     /**
      * @param int $entityId
