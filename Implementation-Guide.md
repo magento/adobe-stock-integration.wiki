@@ -15,4 +15,4 @@ To make at least search requests Adobe integration should be created. Provided A
 # Backend UI 
 * Usage of Magento UI component is mandatory for the project. 
 * Adobe Stock Image Integration should be implemented as default Magento slide out panel. 
-
+Useful information about Magento UI components and how to start development with them you may find in our [UI Components Guide](https://devdocs.magento.com/guides/v2.3/ui_comp_guide/bk-ui_comps.html) on the DevDocs
