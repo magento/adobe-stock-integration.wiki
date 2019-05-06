@@ -4,7 +4,7 @@ The search API endpoint is the main source of Adobe Stock assets and should be c
 We encourage the re-usage of Magento framework interfaces is such cases. 
 
 ### Image List Interface
-```
+```php
 interface GetImageListInterface
 {
     /**
@@ -21,7 +21,7 @@ The interface accepts search criteria object that implements generic framework i
 
 ## Save Image Preview API
 
-```
+```php
 interface SaveImagePreviewInterface
 {
     /**
@@ -34,7 +34,7 @@ interface SaveImagePreviewInterface
 
 ## Save Licensed Image API
 
-```
+```php
 interface SaveLicensedImageInterface
 {
     /**
