@@ -2,7 +2,7 @@
 
 Image list interface
 ```
-interface ImageListInterface
+interface GetImageListInterface
 {
     /**
      * @param SearchCriteriaInterface $searchCriteria
@@ -12,36 +12,24 @@ interface ImageListInterface
 }
 ```
 
-Parameter interface
+
+## Save Image Preview
+
 ```
-interface ParameterInterface
+interface SaveImagePreviewInterface
 {
     /**
-     * @param $value
-     * @param StockApiRequest $request
+     * @param int $mediaId
      * @return bool
      */
-    public function execute($value, StockApiRequest $request) : bool;
+    public function execute(int $mediaId): bool;
 }
 ```
 
-Filter interface
-```
-interface FilterInterface
-{
-    /**
-     * @param $value
-     * @param StockApiRequest $request
-     * @return bool
-     */
-    public function execute($value, StockApiRequest $request) : bool;
-}
-```
-
-## Image Save
+## Save Licensed Image
 
 ```
-interface ImagePreviewSaveInterface
+interface SaveLicensedImageInterface
 {
     /**
      * @param int $mediaId
