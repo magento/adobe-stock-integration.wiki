@@ -14,3 +14,12 @@ Admin User accessed stock images inside Media Gallery
 * User sees total number of images matching search criteria and number of images on the page
 * User sees up to 32 images on the page
 * User can use pagination to get to next/previous page
+
+![Search started](images/search-start.jpg)
+*Search started*
+
+![Search results](images/search-results.jpg)
+*Search results*
+
+![Search no results](images/search-no-results.jpg)
+*Search no results*
