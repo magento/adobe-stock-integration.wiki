@@ -19,6 +19,7 @@ Phase 3 - **Replace watermarked preview with licensed image**
 ![AdobeStockSequense-2](https://user-images.githubusercontent.com/5603216/56696198-c52f4f00-66b0-11e9-9ae0-974f834a2ff6.png)
 
 ## Stories
+* [User configures Adobe Stock integration](https://github.com/magento/adobe-stock-integration/wiki/User-configures-Adobe-Stock-integration)
  * [User accesses stock images from Magento Admin](https://github.com/magento/adobe-stock-integration/wiki/User-accesses-stock-images-from-Magento-Admin)
 *  [User searches images by keywords](https://github.com/magento/adobe-stock-integration/wiki/User-searches-stock-images-by-keywords)
 * [User views the image details](https://github.com/magento/adobe-stock-integration/wiki/User-views-the-image-details)
