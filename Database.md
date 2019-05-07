@@ -1,11 +1,5 @@
 # Database Schema
 
-## Adobe Stock License Request
-
-A table that is used to store temporary request identifier to map the licensing request to an admin user and track licensing request status.
-
-![Adobe Stock License Request DB](https://user-images.githubusercontent.com/2028541/57144895-fa772380-6db9-11e9-8767-1b2da2d5c243.png)
-
 ## Adobe Stock User Profile
 
 A table that is used to store Adobe stock user profile details used for personalization and access/refresh tokens to keep the admin user account connected to Adobe stock API.
@@ -22,15 +16,6 @@ Consider storing as much information as possible to simplify further features de
 
 # Fields details
 
-## Adobe Stock License Request
-
-| Field               |  Data Type | Description |
-|---------------------|-----------|-------------|
-| id                  | int       | primary key |
-| admin_user_id       | int       | Foreign key admin_user.user_id |
-| media_id            | int       | Adobe Stock media id identifier|
-| request_id          | string    | Generated unique identifier of the request |
-
 ## Adobe Stock User Profile
 
 ### adobe_stock_profile table
@@ -45,6 +30,10 @@ The table is populated based on data returned from Adobe authentication callback
 | display_name        | displayName           | string    |             |
 | preferred_languages | preferred_languages   | string    | json representation of array of languages |
 | account_type        | account_type          | string    |             |
+| access_token        | access_token          | string    |             |
+| refresh_token       | refresh_token         | string    |             |
+| created_at          | N/A                   | string    |             |
+| updated_at          | N/A                   | string    |             |
 
 ## Image Metadata Storage
 
