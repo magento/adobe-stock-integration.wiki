@@ -32,3 +32,48 @@ In order to provide more accurate search results should be the ability to modify
 
 Search API service contracts details available on the [Application Service Contracts](https://github.com/magento/adobe-stock-integration/wiki/Service-Contracts#search-api) page
 
+### Request Builder Interface
+
+
+```php
+interface RequestBuilderInterface
+{
+    /**
+     * Set page size for result
+     *
+     * @param int $size
+     * @return void
+     */
+    public function setSize(int $size) : void;
+
+    /**
+     * Set offset size
+     *
+     * @param int $offset
+     * @return void
+     */
+    public function setOffset(int $offset) : void;
+
+    /**
+     * Set sorting
+     *
+     * @param array $sort
+     * @return void
+     */
+    public function setSort(array $sort) : void;
+
+    /**
+     * Bind value to placeholder
+     *
+     * @param string $placeholder
+     * @param mixed $value
+     */
+    public function bind(string $placeholder, $value) : void;
+
+    /**
+     * @return RequestInterface
+     */
+    public function create();
+}
+```
+
