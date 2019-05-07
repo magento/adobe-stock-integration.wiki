@@ -25,7 +25,7 @@ Detailed project roadmap available by the [link](https://github.com/magento/adob
 5. User licenses previously uploaded watermarked image preview
 
  
-# (UI Prototype)[https://xd.adobe.com/view/0a8fc470-497b-4fd6-4043-62560c21d8db-7cbe/]
+# [UI Prototype](https://xd.adobe.com/view/0a8fc470-497b-4fd6-4043-62560c21d8db-7cbe/)
 
 <img width="1208" alt="UI Prototype" src="https://user-images.githubusercontent.com/5603216/56690476-27815300-66a3-11e9-9127-e510dca7a9dd.png">
 
