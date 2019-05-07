@@ -1,5 +1,5 @@
 ## Story
-As a Merchant I want to filter stock images to exclude premium content and narrow search result to images that better fit my needs
+As a Merchant I want to filter stock images by their premium level and narrow search result to images that better fit my needs
 
 ## Business Value
 Better stock image search relevance 
