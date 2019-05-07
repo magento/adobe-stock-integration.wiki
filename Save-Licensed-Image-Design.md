@@ -2,7 +2,7 @@
 
 Image license and save flow when the user is already logged in to Adobe Stock (access token stored in session)
 
-![Logged In Admin Asset Licensing](https://user-images.githubusercontent.com/2028541/57139855-31dfd300-6dae-11e9-9f5c-d355ed83d309.png)
+![Logged In Admin Asset Licensing](https://user-images.githubusercontent.com/2028541/57302550-623bb000-70d3-11e9-9863-e27f3c428f89.png)
 
 ## Asset + authentication licensing flow
 
