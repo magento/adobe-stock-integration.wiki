@@ -32,8 +32,8 @@ The table is populated based on data returned from Adobe authentication callback
 | account_type        | account_type          | string    |             |
 | access_token        | access_token          | string    |             |
 | refresh_token       | refresh_token         | string    |             |
-| created_at          | N/A                   | string    |             |
-| updated_at          | N/A                   | string    |             |
+| created_at          | N/A                   | date    |             |
+| updated_at          | N/A                   | date    |             |
 
 ## Image Metadata Storage
 
