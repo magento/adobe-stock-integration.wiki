@@ -1,3 +1,13 @@
+## Overview
+
+### Authorization
+
+![Authorization](https://user-images.githubusercontent.com/2028541/57307067-ce221680-70db-11e9-8731-0a9467df083f.png)
+
+### Licensing
+
+![Licensing](https://user-images.githubusercontent.com/2028541/57307112-e2661380-70db-11e9-997e-033f7d8c34b4.png)
+
 ## Asset licensing flow for logged in user
 
 Image license and save flow when the user is already logged in to Adobe Stock (access token stored in session)
