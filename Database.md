@@ -4,7 +4,7 @@
 
 A table that is used to store Adobe stock user profile details used for personalization and access/refresh tokens to keep the admin user account connected to Adobe stock API.
 
-![Adobe Stock User Profile DB](https://user-images.githubusercontent.com/2028541/57143290-72dbe580-6db6-11e9-97ef-7beb6095f7bf.png)
+![Adobe Stock User Profile DB](https://user-images.githubusercontent.com/2028541/57305536-286da800-70d9-11e9-9abf-d223fbb16ff5.png)
 
 ## Image Metadata Storage
 
