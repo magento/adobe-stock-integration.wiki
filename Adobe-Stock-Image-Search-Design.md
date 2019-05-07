@@ -77,3 +77,25 @@ interface RequestBuilderInterface
 }
 ```
 
+### Request Configuration
+```xml
+<requests xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
+    <request query="stock_image_search">
+        <queries>
+            <query xsi:type="query" value="$search_parameters$" name="search_parameters">
+                <match field="words"/>
+            </query>
+        </queries>
+        <filters>
+            <filter xsi:type="filter" name="content_type_filter" field="content_type" value="$content_type$"/>
+            <filter xsi:type="filter" name="offensive_filter" field="offensive" value="$offensive$"/>
+            <filter xsi:type="filter" name="isolated_filter" field="isolated" value="$isolated$"/>
+            <filter xsi:type="filter" name="orientation_filter" field="orientation" value="$orientation$"/>
+            <filter xsi:type="filter" name="colors_filter" field="colors" value="$colors$"/>
+            <filter xsi:type="filter" name="premium_filter" field="premium" value="$premium$"/>
+        </filters>
+        <from>0</from>
+        <size>32</size>
+    </request>
+</requests>
+```
