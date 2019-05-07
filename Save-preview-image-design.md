@@ -1,6 +1,4 @@
-![PreviewApi](https://user-images.githubusercontent.com/11355520/57108585-e0c1d780-6cf8-11e9-98c4-528ff0c082ee.png)
-
-![PreviewApi2](https://user-images.githubusercontent.com/2028541/57136634-4cfa1500-6da5-11e9-8cc5-d2f53db99250.png)
+![PreviewApi](https://user-images.githubusercontent.com/2028541/57302213-98c4fb00-70d2-11e9-8846-67f7a984444f.png)
 
 
 ## Service Contracts 
