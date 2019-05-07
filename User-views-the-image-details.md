@@ -18,3 +18,5 @@ provide information for user to take informative decision if the stock image is 
 * * content-type	- Mime type of the asset's content
 * * width - Width in pixels of the full-sized original asset
 * * height - Height in pixels of the full-sized original asset
+
+![Image detail](images/image-simple.jpg)
