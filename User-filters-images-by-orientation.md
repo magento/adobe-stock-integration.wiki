@@ -13,10 +13,10 @@ Better stock image search relevance
 * User sees filter by Orientation
 * User sees the default filter "All" applied. It doesn't filter search result
 * User sees 4 other filtering options available:
--- horizontal
--- vertical
--- square
--- panoramic
+** horizontal
+** vertical
+** square
+** panoramic
 * User selects new value for the filter and applies it
 * User can select several filtering options at the same time (E.g. panoramic+vertical)
 * User sees updated search results with images that match filtering
