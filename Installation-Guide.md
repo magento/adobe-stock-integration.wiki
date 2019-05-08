@@ -2,7 +2,7 @@
 The current repository contains modules that belong to Adobe Stock Integration functionality only. 
 To provide the ability to develop the project locally we introduced flow that can help the external developers work with it. 
 
-#  Set Up
+## Installation as a composer package
 
 1.  [Magento git repository](https://github.com/magento/magento2) is cloned and `2.3-develop` branch is checked out. Checking out any `2.3` release tags should work fine as well.
 
@@ -38,7 +38,7 @@ To provide the ability to develop the project locally we introduced flow that ca
 
 At this point, all of the `adobe-stock-integration` modules are symlinked to `vendor` directory, which allows both running Magento installation with additional modules and development using the git workflow.
 
-## Setting up Git workflow
+### Setting up Git workflow
 In order to improve Developer Experience when working with this repository structure, a few additional items may be configured:
 
 1. Exclude `ext` directories from root directory Git:
@@ -60,7 +60,7 @@ In order to improve Developer Experience when working with this repository struc
    git update-index --no-skip-worktree composer.json
    git update-index --no-skip-worktree composer.lock
    ```
-# Alternative Setup via Modman
+## Installation via modman
 
 1.  [Magento git repository](https://github.com/magento/magento2) is cloned and `2.3-develop` branch is checked out. Checking out any `2.3` release tags should work fine as well.
 
@@ -81,7 +81,15 @@ In order to improve Developer Experience when working with this repository struc
     modman clone git@github.com:magento/adobe-stock-integration.git
     ```
 
-4. Install the required external dependency `adobe/stock-api-libphp` composer package following the instructions: https://github.com/adobe/stock-api-libphp
+### Dependency installation
+
+The required external dependency is `adobe/stock-api-libphp`
+
+    brew install imagemagick
+    brew install pkg-config
+    pecl install imagick
+    composer config repositories.stock-api-libphp vcs git@github.com:adobe/stock-api-libphp.git
+    composer require astock/stock-api-libphp:dev-master
 
 # Adobe Stock API Setup 
 
