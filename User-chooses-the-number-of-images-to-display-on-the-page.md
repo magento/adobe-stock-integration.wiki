@@ -13,3 +13,4 @@ ability to optimize page load
 * User sees 2 other options available: 48, 64
 * User updates the selection
 * User sees the number of images updated on the page
+* User sees that the selection is retained any time they come back to the page
