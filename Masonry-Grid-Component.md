@@ -8,7 +8,10 @@ unified admin user experience, reduce code duplication, save time on development
 
 ## Acceptance Criteria
 
-* Masonry grid component displays images and attributes associated with them. Some examples of successful: implementation: [Responsive grid](https://codepen.io/belbiy/full/gJYwjv) 
+* Masonry grid component displays images and attributes associated with them. Some examples of successful: implementation: 
+  * [Responsive grid](https://codepen.io/belbiy/full/gJYwjv)
+  * [Building the Image Grid from Google Photos](https://medium.com/@danrschlosser/building-the-image-grid-from-google-photos-6a09e193c74a)
+  * [Building the Google Photos Web UI](https://medium.com/google-design/google-photos-45b714dfbed1)
 
 * Responsiveness achieved by resizing images and wrapping them. Space between images always remains the same.
   * Default Space between images - `20px` (UI component configuration)
