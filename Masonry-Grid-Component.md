@@ -15,7 +15,6 @@ unified admin user experience, reduce code duplication, save time on development
   * Default maximum image height - `240px` (UI component configuration)
 * Grid supports pagination
 * Grid saves its state during user session
-* Grid settings that can be configured: 
 
 
 * 3d party developer can extend grid component with the following:
