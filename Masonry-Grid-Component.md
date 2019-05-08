@@ -19,8 +19,7 @@ unified admin user experience, reduce code duplication, save time on development
 
 
 * 3d party developer can extend grid component with the following:
-  * display image attributes in a separate row 
-  * show row with attributes on user action
+  * show image attributes on user action
   * display selected attributes on top of the image (overlay)
   * add call to action buttons on top of the images (overlay)
 
