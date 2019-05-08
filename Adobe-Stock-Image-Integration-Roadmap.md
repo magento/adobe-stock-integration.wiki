@@ -21,6 +21,7 @@ Phase 3 - **Replace watermarked preview with licensed image**
 ## Stories
 * [Masonry Grid Component](https://github.com/magento/adobe-stock-integration/wiki/Masonry-Grid-Component)
 * [User configures Adobe Stock integration](https://github.com/magento/adobe-stock-integration/wiki/User-configures-Adobe-Stock-integration)
+* [Adobe and Magento teams views report on Adobe Stock integration KPIs](https://github.com/magento/adobe-stock-integration/wiki/Adobe-and-Magento-teams-views-report-on-Adobe-Stock-integration-KPIs)
  * [User accesses stock images from Magento Admin](https://github.com/magento/adobe-stock-integration/wiki/User-accesses-stock-images-from-Magento-Admin)
 *  [User searches images by keywords](https://github.com/magento/adobe-stock-integration/wiki/User-searches-stock-images-by-keywords)
 * [User views the image details](https://github.com/magento/adobe-stock-integration/wiki/User-views-the-image-details)
