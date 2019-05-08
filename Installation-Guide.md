@@ -81,9 +81,7 @@ In order to improve Developer Experience when working with this repository struc
     modman clone git@github.com:magento/adobe-stock-integration.git
     ```
 
-4. Install the required external dependency composer package
-
-    composer require adobe/stock-api-libphp
+4. Install the required external dependency `adobe/stock-api-libphp` composer package following the instructions: https://github.com/adobe/stock-api-libphp
 
 # Adobe Stock API Setup 
 
