@@ -25,6 +25,7 @@ Phase 3 - **Replace watermarked preview with licensed image**
 *  [User searches images by keywords](https://github.com/magento/adobe-stock-integration/wiki/User-searches-stock-images-by-keywords)
 * [User views the image details](https://github.com/magento/adobe-stock-integration/wiki/User-views-the-image-details)
 * [User saves image preview](https://github.com/magento/adobe-stock-integration/wiki/User-saves-image-preview)
+* [User returns to the same state of image grid after saving image preview](https://github.com/magento/adobe-stock-integration/wiki/User-returns-to-the-same-state-of-image-grid-after-saving-image-preview)
 * [User filters images by type](https://github.com/magento/adobe-stock-integration/wiki/User-filters-images-by-type)
 * [User filters images by orientation](https://github.com/magento/adobe-stock-integration/wiki/User-filters-images-by-orientation)
 * [User filters images by price](https://github.com/magento/adobe-stock-integration/wiki/User-filters-images-by-price)
