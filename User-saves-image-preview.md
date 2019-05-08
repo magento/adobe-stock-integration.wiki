@@ -26,9 +26,8 @@ no need manually download image preview locally and re-upload it into Magento Me
     * category{id}
     * category{name}
   * keywords - List of localized keywords for the asset
-  * media_type_id - Type of the asset:
-    * 1: Photos
-    * 2: Illustrations
+  * media_type - custom Magento attribute. Value is based on stock media_type_id.
   * content-type - Mime type of the asset's content. E.g.image/jpeg
   * details_url - URL to the Adobe Stock details page for the asset. If you pass the Authorization header with the call, Adobe Stock generates an SSO jump URL.
   * premium_level_id- Asset's premium (pricing) level.
+* If Adobe Stock server is not responding, user sees timeout message 

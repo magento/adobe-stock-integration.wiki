@@ -14,7 +14,7 @@ Admin User accessed stock images inside Media Gallery
 * User sees total number of images matching search criteria and number of images on the page
 * User sees up to 32 images on the page
 * User can use pagination to get to next/previous page
-
+* If Adobe Stock server is not responding, user sees timeout message 
 ![Search started](images/search-start.jpg)
 *Search started*
 

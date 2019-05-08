@@ -1,5 +1,9 @@
 ## Overview
 
+![Search](https://user-images.githubusercontent.com/2028541/57307288-353fcb00-70dc-11e9-904f-eebb2006f8cf.png)
+
+## Flow
+
 ![SearchApi](https://user-images.githubusercontent.com/11355520/57097491-7c454f00-6cdd-11e9-9c07-74dfd3d530f9.png)
 
 ## Search Parameters
@@ -28,3 +32,70 @@ In order to provide more accurate search results should be the ability to modify
 
 Search API service contracts details available on the [Application Service Contracts](https://github.com/magento/adobe-stock-integration/wiki/Service-Contracts#search-api) page
 
+### Request Builder Interface
+
+
+```php
+interface RequestBuilderInterface
+{
+    /**
+     * Set page size for result
+     *
+     * @param int $size
+     * @return void
+     */
+    public function setSize(int $size) : void;
+
+    /**
+     * Set offset size
+     *
+     * @param int $offset
+     * @return void
+     */
+    public function setOffset(int $offset) : void;
+
+    /**
+     * Set sorting
+     *
+     * @param array $sort
+     * @return void
+     */
+    public function setSort(array $sort) : void;
+
+    /**
+     * Bind value to placeholder
+     *
+     * @param string $placeholder
+     * @param mixed $value
+     */
+    public function bind(string $placeholder, $value) : void;
+
+    /**
+     * @return RequestInterface
+     */
+    public function create();
+}
+```
+
+### Request Configuration
+```xml
+<requests xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
+    <request query="stock_image_search">
+        <queries>
+            <query xsi:type="query" value="$search_parameters$" name="search_parameters">
+                <match field="words"/>
+            </query>
+        </queries>
+        <filters>
+            <filter xsi:type="filter" name="content_type_filter" field="content_type" value="$content_type$"/>
+            <filter xsi:type="filter" name="offensive_filter" field="offensive" value="$offensive$"/>
+            <filter xsi:type="filter" name="isolated_filter" field="isolated" value="$isolated$"/>
+            <filter xsi:type="filter" name="orientation_filter" field="orientation" value="$orientation$"/>
+            <filter xsi:type="filter" name="colors_filter" field="colors" value="$colors$"/>
+            <filter xsi:type="filter" name="premium_filter" field="premium" value="$premium$"/>
+        </filters>
+        <from>0</from>
+        <size>32</size>
+    </request>
+</requests>
+```
