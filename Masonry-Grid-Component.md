@@ -8,11 +8,7 @@ unified admin user experience, reduce code duplication, save time on development
 
 ## Acceptance Criteria
 
-* Masonry grid component displays images and attributes associated with them.
-
-Some examples of successful implementation:  
-[Responsive grid](https://codepen.io/belbiy/full/gJYwjv) 
-
+* Masonry grid component displays images and attributes associated with them. Some examples of successful: implementation: [Responsive grid](https://codepen.io/belbiy/full/gJYwjv) 
 
 * Responsiveness achieved by resizing images and wrapping them. Space between images always remains the same.
   * Default Space between images - `20px` (UI component configuration)
@@ -20,11 +16,12 @@ Some examples of successful implementation:
 * Grid supports pagination
 * Grid saves its state during user session
 * Grid settings that can be configured: 
-* * 
+
+
 * 3d party developer can extend grid component with the following:
-* * display image attributes in a separate row 
-* * show row with attributes on user action
-* * display selected attributes on top of the image 
-* * add call to action buttons on top of the images
+  * display image attributes in a separate row 
+  * show row with attributes on user action
+  * display selected attributes on top of the image (overlay)
+  * add call to action buttons on top of the images (overlay)
 
 ![Image grid](images/image-grid.jpg)
