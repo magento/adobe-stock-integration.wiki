@@ -8,10 +8,15 @@ unified admin user experience, reduce code duplication, save time on development
 
 ## Acceptance Criteria
 
-* Masonry grid component displays images and attributes associated with them in a [responsive grid](https://codepen.io/belbiy/full/gJYwjv) 
+* Masonry grid component displays images and attributes associated with them.
+
+Some examples of successful implementation:  
+[Responsive grid](https://codepen.io/belbiy/full/gJYwjv) 
+
+
 * Responsiveness achieved by resizing images and wrapping them. Space between images always remains the same.
-  * Default Space between images - `20px` (configurable)
-  * Default maximum image height - `240px` (configurable)
+  * Default Space between images - `20px` (UI component configuration)
+  * Default maximum image height - `240px` (UI component configuration)
 * Grid supports pagination
 * Grid saves its state during user session
 * Grid settings that can be configured: 
