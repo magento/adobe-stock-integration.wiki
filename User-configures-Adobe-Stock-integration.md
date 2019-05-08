@@ -10,9 +10,11 @@ no need to maintain API credentials on Magento side
 
 ## Acceptance Criteria
 * User goes to Store-Configuration-Advanced-System and sees Adobe Stock Integration configuration options
-* User sees the following required fields:
+* User enables Adobe Stock
+* User sees the following required fields in empty state:
 * * Name (x-product)
 * * API Keys (x-api-key)
+* User sees timeout field with default value <?>
 * User sees a message that explains how to get these credentials with a link to [Adobe.io](https://console.adobe.io)
 * User copies API key generated on Adobe.io side and inserts it into the API key field
 * User sees  a message that API key is valid. If user inserted wrong API key, error message displayed. Configuration can't be saved with not valid API key
