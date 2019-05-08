@@ -15,8 +15,13 @@ provide information for user to take informative decision if the stock image is 
 * * thumbnail_500 -  Extra large (XL) (500 px) image returned with watermark. 
 * * id - Asset's unique identifier
 * * title - Asset's title
-* * content-type	- Mime type of the asset's content
+* * content-type - Mime type of the asset's content
 * * width - Width in pixels of the full-sized original asset
 * * height - Height in pixels of the full-sized original asset
+* User sees selected image in the search result 
+* User selects next image in the grid to view details of and sees the image attributes updated.
+* User scrolls down the page and sees image details going up
+* User hides image details by closing them or selecting this image in the grid once again
+
 
 ![Image detail](images/image-simple.jpg)
