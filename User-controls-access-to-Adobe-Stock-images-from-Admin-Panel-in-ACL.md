@@ -15,3 +15,5 @@ control the level of spending on stock images
   * Save preview images
   * License images
 * User includes Save preview images resource into the role. This will allow admin user with the role assigned only search for stock images and same their previews into Media Gallery. License image is not accessible. 
+* If user doesn't select any of the 2 options, user with the role won't see the access to Adobe Stock from Media Gallery
+* If user selects the parent node Adobe Stock, both child nodes get selected. 
