@@ -19,3 +19,5 @@ no need to maintain API credentials on Magento side
 * User sees a message that API key is valid. If user inserted wrong API key, error message displayed. Configuration can't be saved with not valid API key
 * User copies name that they chose for the integration when created it on adobe.io console
 * User saves configuration 
+
+https://xd.adobe.com/view/0a8fc470-497b-4fd6-4043-62560c21d8db-7cbe/screen/bf0d5d64-e91b-4b77-9926-a3ca7946d808/Configuration
