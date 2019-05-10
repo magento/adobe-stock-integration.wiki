@@ -81,12 +81,8 @@ interface RequestBuilderInterface
 ```xml
 <requests xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
     <request query="stock_image_search">
-        <queries>
-            <query xsi:type="query" value="$search_parameters$" name="search_parameters">
-                <match field="words"/>
-            </query>
-        </queries>
         <filters>
+            <filter xsi:type="filter" name="words" field="words" value="$words$"/>
             <filter xsi:type="filter" name="content_type_filter" field="content_type" value="$content_type$"/>
             <filter xsi:type="filter" name="offensive_filter" field="offensive" value="$offensive$"/>
             <filter xsi:type="filter" name="isolated_filter" field="isolated" value="$isolated$"/>
