@@ -16,7 +16,7 @@ To provide the ability to develop the project locally we introduced flow that ca
     mkdir ext
     ```
 
-3.  Git clone the [`aep-launch`](git@github.com:magento/aep-launch.git) repository into the appropriate directory inside `ext`:
+3.  Git clone the [`adobe-stock-integration`](git@github.com:magento/adobe-stock-integration.git) repository into the appropriate directory inside `ext`:
 
     ```bash
     git clone git@github.com:magento/adobe-stock-integration.git ext/magento/stock-integration
