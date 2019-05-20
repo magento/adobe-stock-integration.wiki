@@ -27,7 +27,7 @@
   * [Modules](https://github.com/magento/adobe-stock-integration/wiki/Modules)
   * [Database](https://github.com/magento/adobe-stock-integration/wiki/Database)
   * [Web API](https://github.com/magento/adobe-stock-integration/wiki/Web-API)
-  * [WIP: Service Contracts](https://github.com/magento/adobe-stock-integration/wiki/Service-Contracts)
+  * [Service Contracts](https://github.com/magento/adobe-stock-integration/wiki/Service-Contracts)
   * [Search Design](https://github.com/magento/adobe-stock-integration/wiki/Adobe-Stock-Image-Search-Design)
   * [Save Preview Image Design](https://github.com/magento/adobe-stock-integration/wiki/Save-preview-image-design)
   * [Save Licensed Image Design](https://github.com/magento/adobe-stock-integration/wiki/Save-Licensed-Image-Design)
