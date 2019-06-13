@@ -9,14 +9,14 @@ To provide the ability to develop the project locally we introduced flow that ca
 I.e. use the following command to retrieve the composer metapackage:
 
     composer create-project --repository=https://repo.magento.com/ magento/project-community-edition <install-directory-name>
- 
+
 2. Install the Adobe Stock Integration metapackage using composer:
 
-    composer require magento/adobe-stock-integration
+    `composer require magento/adobe-stock-integration`
 
 3. Install/upgrade Magento database:
 
-    bin/magento setup:upgrade
+    `bin/magento setup:upgrade`
 
 # Development setup
 
