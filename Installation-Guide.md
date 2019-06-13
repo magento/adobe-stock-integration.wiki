@@ -2,22 +2,6 @@
 The current repository contains modules that belong to Adobe Stock Integration functionality only. 
 To provide the ability to develop the project locally we introduced flow that can help the external developers work with it. 
 
-# Production/testing setup
-
-1. Install Magento framework following the [Installation Guide]
-
-I.e. use the following command to retrieve the composer metapackage:
-
-    composer create-project --repository=https://repo.magento.com/ magento/project-community-edition <install-directory-name>
-
-2. Install the Adobe Stock Integration metapackage using composer:
-
-    `composer require magento/adobe-stock-integration`
-
-3. Install/upgrade Magento database:
-
-    `bin/magento setup:upgrade`
-
 # Development setup
 
 ## Installation as a composer package
