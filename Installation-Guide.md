@@ -83,11 +83,8 @@ In order to improve Developer Experience when working with this repository struc
 
 ### Dependency installation
 
-The required external dependency is `adobe/stock-api-libphp` and it's dependency `ext-imagick`
+The required external dependency is `adobe/stock-api-libphp`
 
-    brew install imagemagick
-    brew install pkg-config
-    pecl install imagick
     composer config repositories.stock-api-libphp vcs git@github.com:adobe/stock-api-libphp.git
     composer require astock/stock-api-libphp:dev-master
 
