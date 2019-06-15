@@ -2,13 +2,27 @@
 
  - Monday, 17:00 UTC
  - Conference link: https://bluejeans.com/647538966
- - [https://github.com/magento/adobe-stock-integration/wiki/Weekly-Calls](More Details)
+ - [More details](https://github.com/magento/adobe-stock-integration/wiki/Weekly-Calls)
 
-### Documentation
-1. [Installation Guide](https://github.com/magento/adobe-stock-integration/wiki/Installation-Guide)
-2. [Implementation Guide](https://github.com/magento/adobe-stock-integration/wiki/Implementation-Guide)
-3. [Project Roadmap](https://github.com/magento/adobe-stock-integration/wiki/Adobe-Stock-Image-Integration-Roadmap)
-4. User Stories
+### Slack:
+ - Join workspace: http://tinyurl.com/engcom-slack
+ - Channel: #adobe-stock
+
+### Technical Documentation
+  * [Installation Guide](https://github.com/magento/adobe-stock-integration/wiki/Installation-Guide)
+  * [Implementation Guide](https://github.com/magento/adobe-stock-integration/wiki/Implementation-Guide)
+  * [Modules](https://github.com/magento/adobe-stock-integration/wiki/Modules)
+  * [Database](https://github.com/magento/adobe-stock-integration/wiki/Database)
+  * [Web API](https://github.com/magento/adobe-stock-integration/wiki/Web-API)
+  * [Service Contracts](https://github.com/magento/adobe-stock-integration/wiki/Service-Contracts)
+  * [Search Design](https://github.com/magento/adobe-stock-integration/wiki/Adobe-Stock-Image-Search-Design)
+  * [Save Preview Image Design](https://github.com/magento/adobe-stock-integration/wiki/Save-preview-image-design)
+  * [Save Licensed Image Design](https://github.com/magento/adobe-stock-integration/wiki/Save-Licensed-Image-Design)
+
+### Product Documentation
+[Project Roadmap](https://github.com/magento/adobe-stock-integration/wiki/Adobe-Stock-Image-Integration-Roadmap)
+
+User Stories:
   * [Masonry Grid Component](https://github.com/magento/adobe-stock-integration/issues/28)
   * [User configures Adobe Stock integration](https://github.com/magento/adobe-stock-integration/issues/29)
   * [Adobe and Magento teams views report on Adobe Stock integration KPIs](https://github.com/magento/adobe-stock-integration/issues/30)
@@ -28,12 +42,3 @@
   * [User navigates to next/previous image from the currently viewed](https://github.com/magento/adobe-stock-integration/issues/40)
   * [User sees stock image attributes localized](https://github.com/magento/adobe-stock-integration/issues/41)
   * [User controls access to Adobe Stock images from Admin Panel in ACL](https://github.com/magento/adobe-stock-integration/issues/42)
-
-5. Technical Designs
-  * [Modules](https://github.com/magento/adobe-stock-integration/wiki/Modules)
-  * [Database](https://github.com/magento/adobe-stock-integration/wiki/Database)
-  * [Web API](https://github.com/magento/adobe-stock-integration/wiki/Web-API)
-  * [Service Contracts](https://github.com/magento/adobe-stock-integration/wiki/Service-Contracts)
-  * [Search Design](https://github.com/magento/adobe-stock-integration/wiki/Adobe-Stock-Image-Search-Design)
-  * [Save Preview Image Design](https://github.com/magento/adobe-stock-integration/wiki/Save-preview-image-design)
-  * [Save Licensed Image Design](https://github.com/magento/adobe-stock-integration/wiki/Save-Licensed-Image-Design)
