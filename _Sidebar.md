@@ -2,6 +2,7 @@
 
  - Monday, 17:00 UTC
  - Conference link: https://bluejeans.com/647538966
+ - [https://github.com/magento/adobe-stock-integration/wiki/Weekly-Calls](More Details)
 
 ### Documentation
 1. [Installation Guide](https://github.com/magento/adobe-stock-integration/wiki/Installation-Guide)
