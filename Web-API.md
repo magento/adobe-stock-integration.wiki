@@ -1,6 +1,6 @@
 Overview
 
-![image](https://user-images.githubusercontent.com/2028541/57308463-4e497b80-70de-11e9-9556-46967e346dc3.png)
+![image](https://user-images.githubusercontent.com/2028541/59567727-42e85900-9069-11e9-9995-717c90e78313.png)
 
 Web API
 
