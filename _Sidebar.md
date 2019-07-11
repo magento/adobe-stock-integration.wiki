@@ -5,8 +5,8 @@
  - [More details](https://github.com/magento/adobe-stock-integration/wiki/Weekly-Public-Meeting)
 
 ### Slack:
- - Join: http://tinyurl.com/engcom-slack
- - Channel: [#adobe-stock](https://magentocommeng.slack.com/messages/CJLSYEPFA)
+ - [Join us](http://tinyurl.com/engcom-slack)
+ - [#adobe-stock](https://magentocommeng.slack.com/messages/CJLSYEPFA)
 
 ### Technical Documentation
   * [Installation Guide](https://github.com/magento/adobe-stock-integration/wiki/Installation-Guide)
