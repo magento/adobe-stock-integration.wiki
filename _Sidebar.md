@@ -1,13 +1,12 @@
 ### Weekly Public Meeting:
 
- - Tuesday, 19:00 Dublin time
- - Conference link: https://bluejeans.com/928607871
+ - Tuesday, 18:00 UTC time
+ - [Conference link](https://bluejeans.com/928607871)
  - [More details](https://github.com/magento/adobe-stock-integration/wiki/Weekly-Public-Meeting)
 
 ### Slack:
  - Join: http://tinyurl.com/engcom-slack
- - Workspace: http://magentocommeng.slack.com
- - Channel: #adobe-stock
+ - Channel: [#adobe-stock](https://magentocommeng.slack.com/messages/CJLSYEPFA)
 
 ### Technical Documentation
   * [Installation Guide](https://github.com/magento/adobe-stock-integration/wiki/Installation-Guide)
