@@ -1,8 +1,8 @@
-### Weekly Calls:
+### Weekly Public Meeting:
 
  - Tuesday, 19:00 Dublin time
  - Conference link: https://bluejeans.com/928607871
- - [More details](https://github.com/magento/adobe-stock-integration/wiki/Weekly-Calls)
+ - [More details](https://github.com/magento/adobe-stock-integration/wiki/Weekly-Public-Meeting)
 
 ### Slack:
  - Join workspace: http://tinyurl.com/engcom-slack
