@@ -1,7 +1,7 @@
 ### Weekly Calls:
 
- - Monday, 17:00 UTC
- - Conference link: https://bluejeans.com/647538966
+ - Tuesday, 19:00 Dublin time
+ - Conference link: https://bluejeans.com/928607871
  - [More details](https://github.com/magento/adobe-stock-integration/wiki/Weekly-Calls)
 
 ### Slack:
