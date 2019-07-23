@@ -38,3 +38,14 @@ Phase 3 - **Replace watermarked preview with licensed image**
 * [User navigates to next/previous image from the currently viewed](https://github.com/magento/adobe-stock-integration/issues/40)
 * [User sees stock image attributes localized](https://github.com/magento/adobe-stock-integration/issues/41)
 * [User controls access to Adobe Stock images from Admin Panel in ACL](https://github.com/magento/adobe-stock-integration/issues/42)
+
+# Phase 2
+
+## Stories
+* User license the image
+* User logs out from Adobe Stock
+* User sees stock image details in Media Gallery
+* User sees licensed images in stock search results
+* User sees related images to the currently viewed image
+* User  images from the same serial that currently viewed image is from
+* User logs into Adobe Stock
