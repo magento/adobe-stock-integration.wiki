@@ -4,6 +4,7 @@
   * [Implementation Guide](https://github.com/magento/adobe-stock-integration/wiki/Implementation-Guide)
 
 ### General Project Overview
+  * [Project Roadmap and Stories](https://github.com/magento/adobe-stock-integration/wiki/Adobe-Stock-Image-Integration-Roadmap)
   * [Visual Design](https://github.com/magento/adobe-stock-integration/wiki/Visual-Desing)
   * [Modules](https://github.com/magento/adobe-stock-integration/wiki/Modules)
   * [Database](https://github.com/magento/adobe-stock-integration/wiki/Database)
@@ -16,9 +17,6 @@
   * [Save Preview Image Design](https://github.com/magento/adobe-stock-integration/wiki/Save-preview-image-design)
   * [Authentication](https://github.com/magento/adobe-stock-integration/wiki/Adobe-Stock-OAuth)
   * [Save Licensed Image Design](https://github.com/magento/adobe-stock-integration/wiki/Save-Licensed-Image-Design)
-
-### Product Documentation and User Stories
-[Project Roadmap](https://github.com/magento/adobe-stock-integration/wiki/Adobe-Stock-Image-Integration-Roadmap)
 
 ### Weekly Public Meeting:
 
