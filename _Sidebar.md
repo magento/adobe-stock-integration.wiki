@@ -1,6 +1,6 @@
 ### Weekly Public Meeting:
 
- - Tuesday, 18:00 UTC time
+ - Tuesday, 19:00 Dublin time
  - [Conference link](https://bluejeans.com/928607871)
  - [More details](https://github.com/magento/adobe-stock-integration/wiki/Weekly-Public-Meeting)
 
