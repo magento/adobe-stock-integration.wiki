@@ -4,7 +4,7 @@
   * [Implementation Guide](https://github.com/magento/adobe-stock-integration/wiki/Implementation-Guide)
 
 ### General Project Overview
-  * [Project Roadmap and Stories](https://github.com/magento/adobe-stock-integration/wiki/Adobe-Stock-Image-Integration-Roadmap)
+  * [Roadmap and Stories](https://github.com/magento/adobe-stock-integration/wiki/Adobe-Stock-Image-Integration-Roadmap)
   * [Visual Design](https://github.com/magento/adobe-stock-integration/wiki/Visual-Desing)
   * [Modules](https://github.com/magento/adobe-stock-integration/wiki/Modules)
   * [Database](https://github.com/magento/adobe-stock-integration/wiki/Database)
