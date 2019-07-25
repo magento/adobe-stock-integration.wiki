@@ -16,16 +16,6 @@ Consider storing as much information as possible to simplify further features de
 
 # Fields details
 
-## Adobe Stock License Request
-
-### abode_stock_request table
-
-| Field               |  Data Type | Description |
-|---------------------|-----------|-------------|
-| id                  | int       | primary key |
-| admin_user_id       | int       | Foreign key admin_user.user_id |
-| request_id          | string    | Generated unique identifier of the request |
-
 ## Adobe Stock User Profile
 
 ### adobe_stock_profile table
