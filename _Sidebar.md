@@ -1,5 +1,5 @@
 ### Get Started
-  * [Project Maintainer](https://github.com/magento/adobe-stock-integration/wiki/Maintainers)
+  * [Project Maintainers (Contact Us)](https://github.com/magento/adobe-stock-integration/wiki/Maintainers)
   * [Installation Guide](https://github.com/magento/adobe-stock-integration/wiki/Installation-Guide)
   * [Implementation Guide](https://github.com/magento/adobe-stock-integration/wiki/Implementation-Guide)
 
