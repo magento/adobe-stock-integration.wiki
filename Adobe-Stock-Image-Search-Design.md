@@ -32,66 +32,43 @@ In order to provide more accurate search results should be the ability to modify
 
 Search API service contracts details available on the [Application Service Contracts](https://github.com/magento/adobe-stock-integration/wiki/Service-Contracts#search-api) page
 
-### Request Builder Interface
+### Search Criteria processing
 
+The `\Magento\AdobeStockClientApi\Api\ClientInterface::search` method is accepting `\Magento\Framework\Api\SearchCriteriaInterface` as an argument.
 
-```php
-interface RequestBuilderInterface
-{
-    /**
-     * Set page size for result
-     *
-     * @param int $size
-     * @return void
-     */
-    public function setSize(int $size) : void;
+The client is using the collection of classes implementing `\Magento\AdobeStockClientApi\Api\SearchParameterProviderInterface` to process search criteria.
 
-    /**
-     * Set offset size
-     *
-     * @param int $offset
-     * @return void
-     */
-    public function setOffset(int $offset) : void;
+### Processing new/custom parameters for a search request to Adobe Stock API
 
-    /**
-     * Set sorting
-     *
-     * @param array $sort
-     * @return void
-     */
-    public function setSort(array $sort) : void;
+In case any additional parameters should be processed for Adobe Stock API search request the following actions should be performed:
+* Create a class implementing `\Magento\AdobeStockClientApi\Api\SearchParameterProviderInterface`
+  * The required values should be transferred from `SearchCriteria` to `SearchParameters` by the implementation
+* Add the created class to `\Magento\AdobeStockClient\Model\SearchParametersProviderComposite` as an item in `providers` array constuctor parameter via `di.xml` `arguments` node
 
-    /**
-     * Bind value to placeholder
-     *
-     * @param string $placeholder
-     * @param mixed $value
-     */
-    public function bind(string $placeholder, $value) : void;
-
-    /**
-     * @return RequestInterface
-     */
-    public function create();
-}
+Example:
+```xml
+    <type name="Magento\AdobeStockClient\Model\SearchParametersProviderComposite">
+        <arguments>
+            <argument name="providers" xsi:type="array">
+                <item name="orientation_filter" xsi:type="object">Magento\AdobeStockClient\Model\SearchParametersProvider\Orientation</item>
+        ...
+        </arguments>
+    </type>
 ```
 
-### Request Configuration
+
+### Simple filters
+
+In case a value from a specific filter of `SearchCriteria` needs to be set to `SearchParameters` via specific methtod without any additional business logic, a new class is not necessary. A `\Magento\AdobeStockClient\Model\SearchParametersProvider\SimpleFilters` class can be configured via DI.
+
+Example:
 ```xml
-<requests xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
-    <request query="stock_image_search">
-        <filters>
-            <filter xsi:type="filter" name="words" field="words" value="$words$"/>
-            <filter xsi:type="filter" name="content_type_filter" field="content_type" value="$content_type$"/>
-            <filter xsi:type="filter" name="offensive_filter" field="offensive" value="$offensive$"/>
-            <filter xsi:type="filter" name="isolated_filter" field="isolated" value="$isolated$"/>
-            <filter xsi:type="filter" name="orientation_filter" field="orientation" value="$orientation$"/>
-            <filter xsi:type="filter" name="colors_filter" field="colors" value="$colors$"/>
-            <filter xsi:type="filter" name="premium_filter" field="premium" value="$premium$"/>
-        </filters>
-        <from>0</from>
-        <size>32</size>
-    </request>
-</requests>
+    <type name="Magento\AdobeStockClient\Model\SearchParametersProvider\SimpleFilters">
+        <arguments>
+            <argument name="filters" xsi:type="array">
+                <item name="premium_price_filter" xsi:type="string">setFilterPremium</item>
+                <item name="colors_filter" xsi:type="string">setFilterColors</item>
+            </argument>
+        </arguments>
+    </type>
 ```
