@@ -92,5 +92,12 @@ The required external dependency is `adobe/stock-api-libphp`
 
 # Adobe Stock API Setup 
 
-In order to use Adobe API account on the https://console.adobe.io should be created. 
-Create new integration to obtain `x-api-key` and `X-Product` to make requests.  
+In order to use Adobe API, an account on the https://console.adobe.io should be created. 
+
+Then create a new integration to obtain `x-api-key` and `X-Product` to make requests. 
+
+![Screenshot 2019-07-28 at 20 52 23](https://user-images.githubusercontent.com/1080386/62012145-426bd380-b17a-11e9-98e1-3f94704d37a6.png)
+
+![Screenshot 2019-07-28 at 20 52 43](https://user-images.githubusercontent.com/1080386/62012152-544d7680-b17a-11e9-9737-de96ab42af7a.png)
+
+![Screenshot 2019-07-28 at 20 56 48](https://user-images.githubusercontent.com/1080386/62012157-69c2a080-b17a-11e9-8496-2b330e79b1eb.png)
