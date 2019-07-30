@@ -91,10 +91,10 @@ The required external dependency is `adobe/stock-api-libphp`
     composer require astock/stock-api-libphp:dev-master
 
 # Adobe Stock API Setup 
+## Generating the API Keys
+In order to use Adobe API, an account in https://console.adobe.io should be created. 
 
-In order to use Adobe API, an account on the https://console.adobe.io should be created. 
-
-Then create a new integration to obtain `x-api-key` and `X-Product` to make requests. 
+Next, create a new integration to obtain `Api-Key` and `Private Key` to make requests. 
 
 ![Screenshot 2019-07-28 at 20 52 23](https://user-images.githubusercontent.com/1080386/62012145-426bd380-b17a-11e9-98e1-3f94704d37a6.png)
 
@@ -102,3 +102,7 @@ Then create a new integration to obtain `x-api-key` and `X-Product` to make requ
 
 ![image](https://user-images.githubusercontent.com/1080386/62152246-0e1f2100-b2fa-11e9-8e68-14ab46709a02.png)
 
+## Using the API Keys
+
+Use the `Api-Key` and `Private Key` generated in the previous step to fill form in your Magento instance.
+![Screenshot 2019-07-30 at 18 50 40](https://user-images.githubusercontent.com/1080386/62152705-f8f6c200-b2fa-11e9-991b-bfe3a9275d98.png)
