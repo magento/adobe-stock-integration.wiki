@@ -100,4 +100,5 @@ Then create a new integration to obtain `x-api-key` and `X-Product` to make requ
 
 ![Screenshot 2019-07-28 at 20 52 43](https://user-images.githubusercontent.com/1080386/62012152-544d7680-b17a-11e9-9737-de96ab42af7a.png)
 
-![Screenshot 2019-07-28 at 20 56 48](https://user-images.githubusercontent.com/1080386/62012157-69c2a080-b17a-11e9-8496-2b330e79b1eb.png)
+![image](https://user-images.githubusercontent.com/1080386/62152246-0e1f2100-b2fa-11e9-8e68-14ab46709a02.png)
+
