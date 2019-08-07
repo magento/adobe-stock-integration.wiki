@@ -52,5 +52,6 @@ Phase 3 - **Replace watermarked preview with licensed image**
 * User sees current image tags
 * User searches for an image by its tag
 * User searches for an image by its ID (to find the image saved as Preview before)
+* User sees credits available on their account 
 * User logs out from Adobe Stock (?)
 * Developer can leverage AdobeLogin implementation in 3d party modules
