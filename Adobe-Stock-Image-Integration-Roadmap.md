@@ -40,6 +40,7 @@ Phase 3 - **Replace watermarked preview with licensed image**
 * [User controls access to Adobe Stock images from Admin Panel in ACL](https://github.com/magento/adobe-stock-integration/issues/42)
 
 # Phase 2
+![Image 8-7-19 at 1 22 PM](https://user-images.githubusercontent.com/5603216/62647636-96af4a00-b916-11e9-9e4d-37859036c7ee.JPG)
 
 ## Stories
 * [User logs into Adobe Stock](https://github.com/magento/adobe-stock-integration/issues/308)
