@@ -51,7 +51,9 @@ Phase 3 - **Replace watermarked preview with licensed image**
 * [User sets the value for image URL ](https://github.com/magento/adobe-stock-integration/issues/328)
 * [User locates preview image in the Media Gallery](https://github.com/magento/adobe-stock-integration/issues/329)
 * User sees images from the same series as the currently viewed image
-* User sees images from the same model as currently viewed
+* User searches for images from the same series as the currently viewed one 
+* User sees images of the same model as currently viewed
+* User searches for images of the same model as the currently viewed one 
 * User sees current image tags
 * User searches for an image by its tag
 * User searches for an image by its ID (to find the image saved as Preview before)
