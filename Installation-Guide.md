@@ -88,7 +88,7 @@ In order to improve Developer Experience when working with this repository struc
 The required external dependency is `adobe/stock-api-libphp`
 
     composer config repositories.stock-api-libphp vcs git@github.com:adobe/stock-api-libphp.git
-    composer require astock/stock-api-libphp:dev-master
+    composer require astock/stock-api-libphp:1.1.0
 
 # Adobe Stock API Setup 
 ## Generating the API Keys
