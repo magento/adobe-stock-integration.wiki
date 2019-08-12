@@ -43,6 +43,7 @@ Phase 3 - **Replace watermarked preview with licensed image**
 ![Image 8-7-19 at 1 22 PM](https://user-images.githubusercontent.com/5603216/62647636-96af4a00-b916-11e9-9e4d-37859036c7ee.JPG)
 
 ## Stories
+* [User sees the curated images when open Stock](https://github.com/magento/adobe-stock-integration/issues/344)
 * [User logs into Adobe Stock](https://github.com/magento/adobe-stock-integration/issues/308)
 * [User licenses an image](https://github.com/magento/adobe-stock-integration/issues/307)
 * [User views licensed images in the grid](https://github.com/magento/adobe-stock-integration/issues/309)
