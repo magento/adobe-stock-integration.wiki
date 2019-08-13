@@ -57,6 +57,7 @@ Phase 3 - **Replace watermarked preview with licensed image**
 * [User searches for images of the same model as the currently viewed one](https://github.com/magento/adobe-stock-integration/issues/347)
 * [User sees current image tags](https://github.com/magento/adobe-stock-integration/issues/349)
 * [User searches for an image by its tag](https://github.com/magento/adobe-stock-integration/issues/348)
-* User sees credits available on their account 
+* [User sees credits available on their account ](https://github.com/magento/adobe-stock-integration/issues/356)
 * User logs out from Adobe Stock
+* User signs up for Stock
 * Developer can leverage AdobeLogin implementation in 3d party modules
