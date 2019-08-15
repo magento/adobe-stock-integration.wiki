@@ -28,6 +28,9 @@ To provide the ability to develop the project locally we introduced flow that ca
     * `minimum-stability` for packages is updated to `dev` value. This allows to install development modules:
 
             composer config minimum-stability dev
+
+    * To be able to work with stable packages enable the `prefer-stable` property: `prefer-stable: true`. It should be included right above the `minimum-stability` setting.
+
     * Local package sources are configured, to let Composer know where to find the modules. The following command will configure the extension code, inside `ext` directory, to be treated as a package and symlinked to the `vendor` directory:
 
             composer config repositories.ext path "./ext/*/*/*"
