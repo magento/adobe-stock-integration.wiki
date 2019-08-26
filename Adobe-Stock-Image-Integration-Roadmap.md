@@ -36,7 +36,6 @@ Phase 3 - **Replace watermarked preview with licensed image**
 * [User chooses the number of images to display on the page](https://github.com/magento/adobe-stock-integration/issues/38)
 * [User sorts the order of images in the grid](https://github.com/magento/adobe-stock-integration/issues/39)
 * [User navigates to next/previous image from the currently viewed](https://github.com/magento/adobe-stock-integration/issues/40)
-* [User sees stock image attributes localized](https://github.com/magento/adobe-stock-integration/issues/41)
 * [User controls access to Adobe Stock images from Admin Panel in ACL](https://github.com/magento/adobe-stock-integration/issues/42)
 
 # Phase 2
@@ -59,5 +58,6 @@ Phase 3 - **Replace watermarked preview with licensed image**
 * [User searches for an image by its tag](https://github.com/magento/adobe-stock-integration/issues/348)
 * [User sees credits available on their account ](https://github.com/magento/adobe-stock-integration/issues/356)
 * User logs out from Adobe Stock
+* [User sees stock interface localized](https://github.com/magento/adobe-stock-integration/issues/41)
 * User signs up for Stock
 * Developer can leverage AdobeLogin implementation in 3d party modules
