@@ -59,5 +59,4 @@ Phase 3 - **Replace watermarked preview with licensed image**
 * [User sees credits available on their account ](https://github.com/magento/adobe-stock-integration/issues/356)
 * [User signs out from Stock](https://github.com/magento/adobe-stock-integration/issues/389)
 * [User sees stock interface localized](https://github.com/magento/adobe-stock-integration/issues/41)
-* User signs up for Stock
-* Developer can leverage AdobeLogin implementation in 3d party modules
+* [Developer can leverage AdobeLogin implementation in 3d party modules](https://github.com/magento/adobe-stock-integration/issues/390)
