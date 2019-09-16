@@ -62,9 +62,11 @@ Phase 3 - **Replace watermarked preview with licensed image**
 * [Developer can leverage AdobeLogin implementation in 3d party modules](https://github.com/magento/adobe-stock-integration/issues/390)
 
 # Phase 3
-* User sees basic image attributes in Media Gallery 
+* [User sees basic image attributes in Media Gallery](https://github.com/magento/adobe-stock-integration/issues/428)
+* [User licenses the image inside Media Gallery](https://github.com/magento/adobe-stock-integration/issues/429)
+* [User views stock license status in Media Gallery grid](https://github.com/magento/adobe-stock-integration/issues/430) 
 * User sees image camera  data in Media Gallery 
-* User licenses the image inside Media Gallery
 * User logs into Stock in Media Gallery
 * User logs out from Stock in Media Gallery 
+* User updates basic image attributes in Media Gallery
 * User sees pages the image is used in Magento
