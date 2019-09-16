@@ -60,3 +60,11 @@ Phase 3 - **Replace watermarked preview with licensed image**
 * [User signs out from Stock](https://github.com/magento/adobe-stock-integration/issues/389)
 * [User sees stock interface localized](https://github.com/magento/adobe-stock-integration/issues/41)
 * [Developer can leverage AdobeLogin implementation in 3d party modules](https://github.com/magento/adobe-stock-integration/issues/390)
+
+#Phase 3
+* User sees basic image attributes in Media Gallery 
+* User sees image camera  data in Media Gallery 
+* User licenses the image inside Media Gallery
+* User logs into Stock in Media Gallery
+* User logs out from Stock in Media Gallery 
+* User sees pages the image is used in Magento
