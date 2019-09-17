@@ -1,5 +1,7 @@
 # Project functional tests coverage table
 
+### Milestone 1
+
 | Story                                          | Hiptest test cases                                                                         | MFTF test (or issue/pull request)                             |
 |------------------------------------------------|--------------------------------------------------------------------------------------------|---------------------------------------------------------------|
 | [Story #1] Panel                               | [link](https://app.hiptest.com/projects/131313/test-plan/folders/943908/scenarios/3198694)         | AdminAdobeStockPanelTest                                      |
