@@ -10,6 +10,7 @@
   * [Database](https://github.com/magento/adobe-stock-integration/wiki/Database)
   * [Web API](https://github.com/magento/adobe-stock-integration/wiki/Web-API)
   * [Service Contracts](https://github.com/magento/adobe-stock-integration/wiki/Service-Contracts)
+  * [Test Coverage](https://github.com/magento/adobe-stock-integration/wiki/Functional-test-coverage)
 
 ### Technical Designs and Guidelines
   * [Adobe Stock OAuth](https://github.com/magento/adobe-stock-integration/wiki/Adobe-Stock-OAuth)
