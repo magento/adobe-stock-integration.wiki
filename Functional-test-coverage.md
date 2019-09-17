@@ -2,7 +2,7 @@
 
 ### Milestone 1
 
-| Story                                          | Hiptest test cases                                                                         | MFTF test (or issue/pull request)                             |
+| Story                                          | Test case                                                                         | Automation                             |
 |------------------------------------------------|--------------------------------------------------------------------------------------------|---------------------------------------------------------------|
 | [Story #1] Panel                               | [link](https://app.hiptest.com/projects/131313/test-plan/folders/943908/scenarios/3198694)         | AdminAdobeStockPanelTest                                      |
 | [Story #2] Search                              | [link](https://app.hiptest.com/projects/131313/test-plan/folders/943908/scenarios/3199830)         | AdminAdobeStockSearchTest                                     |
