@@ -23,3 +23,9 @@
 | [Story #17] Next/Prev navigation               | [link](https://app.hiptest.com/projects/131313/test-plan/folders/943908/scenarios/3218871)         | AdminAdobeStockImagesPreviewNavigationTest                    |
 | [Story #18] Localization                       | [link](https://app.hiptest.com/projects/131313/test-plan/folders/943908/scenarios/3218880)         | AdminAdobeStockLocalizationTest                               |
 | [Story #19] ACL                                | [link](https://app.hiptest.com/projects/131313/test-plan/folders/943908/scenarios/3218882)         | AdminAdobeStockACLTest                                        |
+
+### Milestone 2
+
+| Story                                          | Test case                                                                         | Automation                             |
+|------------------------------------------------|--------------------------------------------------------------------------------------------|---------------------------------------------------------------|
+| | | |
