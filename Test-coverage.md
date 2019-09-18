@@ -28,4 +28,4 @@
 
 | Story                                          | Test case                                                                         | Automation                             |
 |------------------------------------------------|--------------------------------------------------------------------------------------------|---------------------------------------------------------------|
-| | | |
+| [Story #20] User licenses an image | [link](https://app.hiptest.com/projects/131313/test-plan/folders/1051731/scenarios/3579300) | MFTF issue to be created |
