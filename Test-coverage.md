@@ -11,7 +11,7 @@
 | [Story #5] Masonry Grid Component              | N/A                                                                                        | N/A                                                           |
 | [Story #6] Configuration                       | [link](https://app.hiptest.com/projects/131313/test-plan/folders/943908/scenarios/3216034)         | AdminAdobeStockConfigurationTest                              |
 | [Story #7] Integration KPIs Report             | N/A                                                                                        | N/A                                                           |
-| [Story #8] Preserve filters state              | TBD                                                                                        | TBD                                                           |
+| [Story #8] Preserve filters state              | TBD                                                                                        | https://github.com/magento/adobe-stock-integration/issues/31                                                           |
 | [Story #9] User filters images by type         | [link](https://app.hiptest.com/projects/131313/test-plan/folders/943908/scenarios/3216729) | AdminAdobeStockIsolatedFilterTest (to rename)                 |
 | [Story #10] User filters images by orientation | [link](https://app.hiptest.com/projects/131313/test-plan/folders/943908/scenarios/3217694)         | AdminAdobeStockOrientationFilterTest                          |
 | [Story #11] User filters images by price       | [link](https://app.hiptest.com/projects/131313/test-plan/folders/943908/scenarios/3217868)         | AdminAdobeStockPriceFilterTest                                |
