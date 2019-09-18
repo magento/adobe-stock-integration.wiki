@@ -45,3 +45,8 @@
 | [Story #35] User sees credits available on their account | [link](https://app.hiptest.com/projects/131313/test-plan/folders/1051731/scenarios/3579523) | TODO: MFTF issue to be created |
 | [Story #36] User signs out from Stock | [link](https://app.hiptest.com/projects/131313/test-plan/folders/1051731/scenarios/3579524) | TODO: MFTF issue to be created |
 | [Story #37] Adobe IMS Login is available for 3-d party devs | N/A - separate project | N/A - separate project |
+
+### Milestone 3
+
+| Story                                          | Test case                                                                         | Automation                             |
+|------------------------------------------------|--------------------------------------------------------------------------------------------|---------------------------------------------------------------|
