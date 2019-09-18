@@ -28,4 +28,5 @@
 
 | Story                                          | Test case                                                                         | Automation                             |
 |------------------------------------------------|--------------------------------------------------------------------------------------------|---------------------------------------------------------------|
-| [Story #20] User licenses an image | [link](https://app.hiptest.com/projects/131313/test-plan/folders/1051731/scenarios/3579300) | MFTF issue to be created |
+| [Story #20] User licenses an image | [link](https://app.hiptest.com/projects/131313/test-plan/folders/1051731/scenarios/3579333) | TODO: MFTF issue to be created |
+| [Story #21] Adobe Sign In | [link](https://app.hiptest.com/projects/131313/test-plan/folders/1051731/scenarios/3579351) | TODO: MFTF issue to be created |
