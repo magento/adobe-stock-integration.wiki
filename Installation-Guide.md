@@ -101,7 +101,8 @@ Next, create a new integration to obtain `Api-Key` and `Private Key` to make req
 
 ![Screenshot 2019-07-28 at 20 52 23](https://user-images.githubusercontent.com/1080386/62012145-426bd380-b17a-11e9-98e1-3f94704d37a6.png)
 
-![Screenshot 2019-07-28 at 20 52 43](https://user-images.githubusercontent.com/1080386/62012152-544d7680-b17a-11e9-9737-de96ab42af7a.png)
+Please make sure you have to select `Creative SDK` option. `magento/adobe-stock-integration` does not support `Adobe Stock` because of missing several important features
+![image](https://user-images.githubusercontent.com/39480008/65178209-de78d380-da75-11e9-922a-9711255eb2ff.png)
 
 ![image](https://user-images.githubusercontent.com/1080386/62152246-0e1f2100-b2fa-11e9-8e68-14ab46709a02.png)
 
