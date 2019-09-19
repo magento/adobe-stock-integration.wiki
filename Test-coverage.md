@@ -50,3 +50,6 @@
 
 | Story                                          | Test case                                                                         | Automation                             |
 |------------------------------------------------|--------------------------------------------------------------------------------------------|---------------------------------------------------------------|
+| [Story #38] User views basic image attributes in Media Gallery | [link](https://app.hiptest.com/projects/131313/test-plan/folders/1054245/scenarios/3586844) | TODO: MFTF issue to be created |
+| [Story #39] User license the preview image in Media Gallery | [link](https://app.hiptest.com/projects/131313/test-plan/folders/1054245/scenarios/3586886) | TODO: MFTF issue to be created |
+| [Story #40] User views stock license status in Media Gallery | [link](https://app.hiptest.com/projects/131313/test-plan/folders/1054245/scenarios/3586914) | TODO: MFTF issue to be created |
