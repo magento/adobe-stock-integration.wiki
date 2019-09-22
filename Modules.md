@@ -8,4 +8,6 @@ Magento Adobe Stock Integration modules are provided via `magento/adobe-stock-in
 
 ## Modules by layer
 
-TBD
+<p align="center">
+ <img alt="Modules structure" width="600" src="https://user-images.githubusercontent.com/2028541/65392912-411de800-dd72-11e9-9774-28060d57f323.png">
+</p>
