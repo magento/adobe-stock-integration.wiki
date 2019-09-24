@@ -53,3 +53,5 @@
 | [Story #38 User views basic image attributes in Media Gallery](https://github.com/magento/adobe-stock-integration/issues/428) | [link](https://app.hiptest.com/projects/131313/test-plan/folders/1054245/scenarios/3586844) | https://github.com/magento/adobe-stock-integration/issues/456 |
 | [Story #39 User license the preview image in Media Gallery](https://github.com/magento/adobe-stock-integration/issues/429) | [link](https://app.hiptest.com/projects/131313/test-plan/folders/1054245/scenarios/3586886) | https://github.com/magento/adobe-stock-integration/issues/457 |
 | [Story #40 User views stock license status in Media Gallery](https://github.com/magento/adobe-stock-integration/issues/430) | [link](https://app.hiptest.com/projects/131313/test-plan/folders/1054245/scenarios/3586914) | https://github.com/magento/adobe-stock-integration/issues/458 |
+| [Story #41 User views limited image information from the image grid in Media Gallery](https://github.com/magento/adobe-stock-integration/issues/460) | TODO | TODO |
+| [Story #42 User deletes images contextually](https://github.com/magento/adobe-stock-integration/issues/461) | TODO | TODO |
