@@ -44,7 +44,7 @@ To provide the ability to develop the project locally we introduced a developmen
 
 At this point, all of the `adobe-stock-integration` modules are symlinked inside the `vendor` directory, which allows both running a Magento installation with additional modules as well as doing development using the standard git workflow.
 
-You may need to ensure that there are no `Magento_Adobe*` modules listed as disabled when you run `magento module:status`. If they are, enable them all by running `magento module:enable <each Adobe_Magento* module>`. Follow the ensuing instructions around running `magento setup:upgrade` and `magento setup:di:compile` if those are displayed.
+You may need to ensure that there are no `Magento_Adobe*` modules listed as disabled when you run `magento module:status`. If they are, enable them all by running `magento module:enable -c <each Adobe_Magento* module>`. Follow the ensuing instructions around running `magento setup:upgrade` and `magento setup:di:compile` if those are displayed.
 
 ### Setting up Git workflow
 In order to improve the developer experience when working with this repository structure, a few additional items may be configured:
