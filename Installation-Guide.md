@@ -44,6 +44,8 @@ To provide the ability to develop the project locally we introduced a developmen
 
 At this point, all of the `adobe-stock-integration` modules are symlinked inside the `vendor` directory, which allows both running a Magento installation with additional modules as well as doing development using the standard git workflow.
 
+You may need to ensure that there are no `Magento_Adobe*` modules listed as disabled when you run `magento module:status`. If they are, enable them all by running `magento module:enable <each Adobe_Magento* module>`. Follow the ensuing instructions around running `magento setup:upgrade` and `magento setup:di:compile` if those are displayed.
+
 ### Setting up Git workflow
 In order to improve the developer experience when working with this repository structure, a few additional items may be configured:
 
@@ -105,10 +107,13 @@ Next, create a new integration to obtain an `Api-Key` and `Private Key` which ar
 
 ![Screenshot 2019-07-28 at 20 52 23](https://user-images.githubusercontent.com/1080386/62012145-426bd380-b17a-11e9-98e1-3f94704d37a6.png)
 
-Select the `Creative SDK` option. `magento/adobe-stock-integration` does not currently support `Adobe Stock` because of missing several important features
+Select the `Creative SDK` option. `magento/adobe-stock-integration` does not currently support `Adobe Stock` because of missing several important features.
+
 ![image](https://user-images.githubusercontent.com/39480008/65178209-de78d380-da75-11e9-922a-9711255eb2ff.png)
 
 ![image](https://user-images.githubusercontent.com/1080386/62152246-0e1f2100-b2fa-11e9-8e68-14ab46709a02.png)
+
+The correct value to use for the redirect URI depends on your Magento instance. These URIs will be displayed in the Admin section of your Magento instance, under Stores -> Configuration -> Advanced -> Adobe Stock Integration, at the very end of the page.
 
 ## Using the API Keys
 
