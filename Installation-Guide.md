@@ -21,7 +21,7 @@ To provide the ability to develop the project locally we introduced flow that ca
 3.  Git clone the [`adobe-stock-integration`](git@github.com:magento/adobe-stock-integration.git) repository into the appropriate directory inside `ext`:
 
     ```bash
-    git clone git@github.com:magento/adobe-stock-integration.git magento/stock-integration
+    git clone git@github.com:magento/adobe-stock-integration.git ext/magento/stock-integration
     ```
 
 3.  Update Composer settings for the project to allow a better development workflow:
