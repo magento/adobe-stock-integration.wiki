@@ -118,4 +118,4 @@ The correct value to use for the redirect URI depends on your Magento instance. 
 ## Using the API Keys
 
 Use the `Api-Key` and `Private Key` generated in the previous step to fill out the system configuration form in your Magento instance.
-![Screenshot 2019-07-30 at 18 50 40](https://user-images.githubusercontent.com/1080386/62152705-f8f6c200-b2fa-11e9-991b-bfe3a9275d98.png)
+![image](https://user-images.githubusercontent.com/52645/66237868-23327a80-e6c4-11e9-9252-60af7143c445.png)
