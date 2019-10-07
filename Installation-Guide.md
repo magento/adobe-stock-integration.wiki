@@ -44,7 +44,7 @@ To provide the ability to develop the project locally we introduced a developmen
 
 At this point, all of the `adobe-stock-integration` modules are symlinked inside the `vendor` directory, which allows both running a Magento installation with additional modules as well as doing development using the standard git workflow.
 
-You may need to ensure that there are no `Magento_Adobe*` modules listed as disabled when you run `magento module:status`. If they are, enable them all by running `magento module:enable -c <each Adobe_Magento* module>`. Follow the ensuing instructions around running `magento setup:upgrade` and `magento setup:di:compile` if those are displayed.
+You may need to ensure that there are no `Magento_Adobe*` modules listed as disabled when you run `magento module:status`. If they are, [follow the docs on how to enable modules](https://devdocs.magento.com/guides/v2.3/extension-dev-guide/build/enable-module.html).
 
 ### Setting up Git workflow
 In order to improve the developer experience when working with this repository structure, a few additional items may be configured:
@@ -113,7 +113,18 @@ Select the `Creative SDK` option. `magento/adobe-stock-integration` does not cur
 
 ![image](https://user-images.githubusercontent.com/1080386/62152246-0e1f2100-b2fa-11e9-8e68-14ab46709a02.png)
 
-The correct value to use for the redirect URI depends on your Magento instance. These URIs will be displayed in the Admin section of your Magento instance, under Stores -> Configuration -> Advanced -> Adobe Stock Integration, at the very end of the page.
+The correct value to use for the redirect URI depends on your Magento instance. The URI will look like:
+
+    ${HOST}/${ADMIN_URI}/adobe_ims/oauth/callback/
+
+Where `${HOST}` is your magento2 instance's fully qualified domain name (i.e. https://magento2.test) and `${ADMIN_URI}` is your instance's admin URI (can be retrieved by running `magento info:adminuri`).
+
+The redirect URI pattern is the same as your redirect URI with two changes:
+
+1. Any periods (`.`) need to be escaped with two backslashes.
+2. You will need to add `.*` to the end of the pattern.
+
+For example, if your redirect URI is `https://magento2.test/admin_wa7h9n/adobe_ims/oauth/callback/`, your redirect URI pattern will be `https://magento2\\.test/admin_wa7h9n/adobe_ims/oauth/callback/.*`.
 
 ## Using the API Keys
 
