@@ -128,5 +128,5 @@ For example, if your redirect URI is `https://magento2.test/admin_wa7h9n/adobe_i
 
 ## Using the API Keys
 
-Use the `Api-Key` and `Private Key` generated in the previous step to fill out the system configuration form in your Magento instance.
+Use the `Api-Key` and `Private Key` generated in the previous step to fill out the system configuration form in your Magento instance(Stores -> Configuration -> Advanced -> System -> Adobe Stock Integration).
 ![image](https://user-images.githubusercontent.com/52645/66237868-23327a80-e6c4-11e9-9252-60af7143c445.png)
