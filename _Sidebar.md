@@ -2,6 +2,7 @@
   * [Project Maintainers (Contact Us)](https://github.com/magento/adobe-stock-integration/wiki/Maintainers)
   * [Installation Guide](https://github.com/magento/adobe-stock-integration/wiki/Installation-Guide)
   * [Implementation Guide](https://github.com/magento/adobe-stock-integration/wiki/Implementation-Guide)
+  * [Branching Strategy](https://github.com/magento/adobe-stock-integration/wiki/Branching-Strategy)
 
 ### General Project Overview
   * [Roadmap and Stories](https://github.com/magento/adobe-stock-integration/wiki/Adobe-Stock-Image-Integration-Roadmap)
