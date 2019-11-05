@@ -1,6 +1,6 @@
 # Magento Adobe Stock Integration branching strategy
 
-| Branch        | Purpose                                              |
-|---------------|------------------------------------------------------|
-| develop       | Feature development for oncoming releases            |
-| 2.3.4-release | Release branch for the package compatible with 2.3.4 |
+| Branch        | Purpose                                                      |
+|---------------|--------------------------------------------------------------|
+| develop       | Initial development (Milestones 1 and 2)                     |
+| 1.1-develop   | Development for the next version (Milestone 3) functionality |
