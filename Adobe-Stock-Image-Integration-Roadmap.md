@@ -67,7 +67,7 @@ Phase 3 - **Replace watermarked preview with licensed image**
 * [User views stock license status in Media Gallery grid](https://github.com/magento/adobe-stock-integration/issues/430) 
 * [User views limited image information from the image grid in Media Gallery](https://github.com/magento/adobe-stock-integration/issues/460)
 * [User deletes the image contextually](https://github.com/magento/adobe-stock-integration/issues/461) 
-* User sees image camera  data in Media Gallery  
+* [User sees image camera  data in Media Gallery](https://github.com/magento/adobe-stock-integration/issues/717) 
 * User edits basic image attributes in Media Gallery
 * User sees pages the image is used in Magento
 * User logs into Stock in Media Gallery
