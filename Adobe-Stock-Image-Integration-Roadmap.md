@@ -68,11 +68,12 @@ Phase 3 - **Replace watermarked preview with licensed image**
 * [User views limited image information from the image grid in Media Gallery](https://github.com/magento/adobe-stock-integration/issues/460)
 * [User sees pages the image is used in Magento](https://github.com/magento/adobe-stock-integration/issues/717) 
 * [User edits image attributes in Media Gallery](https://github.com/magento/adobe-stock-integration/issues/724)
-* User filters images by the license status 
+* [User filters images by the license status](https://github.com/magento/adobe-stock-integration/issues/755)
 * User filters images by the upload date 
 * User filters images by the modified date 
 * [User filters images by their keywords](https://github.com/magento/adobe-stock-integration/issues/725)
 * [User deletes the image contextually](https://github.com/magento/adobe-stock-integration/issues/461) 
+* User saves filters state as a grid view 
 * User uses pagination to navigate through the images in Media Gallery
 * User chooses the number of images to display on a page 
 * User logs into Stock in Media Gallery
