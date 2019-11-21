@@ -28,7 +28,7 @@
 
 | Story                                          | Test case                                                                         | Automation                             |
 |------------------------------------------------|--------------------------------------------------------------------------------------------|---------------------------------------------------------------|
-| [Story #20 User licenses an image](https://github.com/magento/adobe-stock-integration/issues/307) | [link](https://app.hiptest.com/projects/131313/test-plan/folders/1051731/scenarios/3579333) | https://github.com/magento/adobe-stock-integration/issues/440 |
+| [Story #20 User licenses an image](https://github.com/magento/adobe-stock-integration/issues/307) | [link](https://app.hiptest.com/projects/131313/test-plan/folders/1051731/scenarios/3579333) | AdminAdobeStockNotLicensedImageLicenseTest |
 | [Story #21 Adobe Sign In](https://github.com/magento/adobe-stock-integration/issues/308) | [link](https://app.hiptest.com/projects/131313/test-plan/folders/1051731/scenarios/3579351) | AdminAdobeStockSignInSignOutTest |
 | [Story #22 User views licensed images in the grid](https://github.com/magento/adobe-stock-integration/issues/309) | [link](https://app.hiptest.com/projects/131313/test-plan/folders/1051731/scenarios/3579363) | https://github.com/magento/adobe-stock-integration/issues/442 |
 | [Story #23 User saves licensed image into Magento Media Gallery](https://github.com/magento/adobe-stock-integration/issues/310) | [link](https://app.hiptest.com/projects/131313/test-plan/folders/1051731/scenarios/3579416) | https://github.com/magento/adobe-stock-integration/issues/443 |
