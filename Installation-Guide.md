@@ -94,7 +94,7 @@ In order to improve the developer experience when working with this repository s
 
 The required external dependency is `adobe/stock-api-libphp`
 
-    composer require astock/stock-api-libphp:1.1.2
+    composer require astock/stock-api-libphp
 
 # Adobe Stock API Setup
 
