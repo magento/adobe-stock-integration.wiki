@@ -1,8 +1,40 @@
 #  Overview
-The current repository contains modules that belong to Adobe Stock Integration functionality only. 
-To provide the ability to develop the project locally we introduced a development workflow that can help external developers work with the project. 
+The current repository contains modules that belong to Adobe Stock Integration functionality only. In order to use the Magento Adobe Stock Integration the package needs to be installed on top of magento2 framework installation.
 
 # Development setup
+
+## Installation via modman
+
+1.  Clone the [`magento2` git repository](https://github.com/magento/magento2) and check out the `2.3-develop` branch. Checking out any `2.3` release tags should work fine as well.
+
+    ```bash
+    git clone git@github.com:magento/magento2.git .
+    ```
+
+2.  Ensure [Module Manger (modman)](https://github.com/colinmollenhour/modman) is installed:
+
+    ```bash
+    brew install modman
+    ```
+
+3.  Clone the Adobe Stock Integration repo from the project root directory via modman - the metapackage will be stored inside the `.modman` directory, module symlinks will be created in `app/code` directory:
+
+    ```bash
+    modman init
+    modman clone git@github.com:magento/adobe-stock-integration.git
+    ```
+
+4. Install the Adobe Stock PHP SDK (required dependency) `adobe/stock-api-libphp` via composer
+
+    composer require astock/stock-api-libphp
+
+5. Ensure Adobe Stock Integration modules are enabled `bin/magento module:status` / `bin/magento module:enable` (https://devdocs.magento.com/guides/v2.3/extension-dev-guide/build/enable-module.html).
+
+6. Install/Upgrade the database
+
+    bin/magento setup:install ...
+    or
+    bin/magento setup:upgrade
 
 ## Installation as a composer package
 
@@ -42,9 +74,15 @@ To provide the ability to develop the project locally we introduced a developmen
     composer require magento/adobe-stock-integration
     ```
 
-At this point, all of the `adobe-stock-integration` modules are symlinked inside the `vendor` directory, which allows both running a Magento installation with additional modules as well as doing development using the standard git workflow.
+6. Ensure Adobe Stock Integration modules are enabled `bin/magento module:status` / `bin/magento module:enable` (https://devdocs.magento.com/guides/v2.3/extension-dev-guide/build/enable-module.html).
 
-You may need to ensure that there are no `Magento_Adobe*` modules listed as disabled when you run `bin/magento module:status`. If they are, [follow the docs on how to enable modules](https://devdocs.magento.com/guides/v2.3/extension-dev-guide/build/enable-module.html).
+7. Install/Upgrade the database
+
+    bin/magento setup:install ...
+    or
+    bin/magento setup:upgrade
+
+At this point, all of the `adobe-stock-integration` modules are symlinked inside the `vendor` directory, which allows both running a Magento installation with additional modules as well as doing development using the standard git workflow.
 
 ### Setting up Git workflow
 In order to improve the developer experience when working with this repository structure, a few additional items may be configured:
@@ -68,64 +106,40 @@ In order to improve the developer experience when working with this repository s
    git update-index --no-skip-worktree composer.json
    git update-index --no-skip-worktree composer.lock
    ```
+# Configuration
 
-## Installation via modman
+## Retrieve the Adobe Stock API Key and Secret
 
-1.  Clone the [`magento2` git repository](https://github.com/magento/magento2) and check out the `2.3-develop` branch. Checking out any `2.3` release tags should work fine as well.
+In order to use Adobe APIs you need to have an [adobe.com](https://adobe.com) account.
 
-    ```bash
-    git clone git@github.com:magento/magento2.git .
-    ```
+1. Login to [console.adobe.io](https://https://console.adobe.io/)
 
-2.  Ensure [Module Manger (modman)](https://github.com/colinmollenhour/modman) is installed:
+2. Open Integrations tab using a link in the header or go to [console.adobe.io/integrations](https://console.adobe.io/integrations)
 
-    ```bash
-    brew install modman
-    ```
+![image](https://user-images.githubusercontent.com/2028541/70395136-adb09680-19f3-11ea-9d29-d0e1f1b20142.png)
 
-3.  Clone the Adobe Stock Integration repo from the project root directory via modman - the metapackage will be stored inside the `.modman` directory, module symlinks will be created in `app/code` directory:
+3. Create "New Integration"
 
-    ```bash
-    modman init
-    modman clone git@github.com:magento/adobe-stock-integration.git
-    ```
+4. Select "Access an API" integration purpose
 
-### Dependency installation
+![image](https://user-images.githubusercontent.com/2028541/70395156-e3557f80-19f3-11ea-8ca1-4e4e8a741830.png)
 
-The required external dependency is `adobe/stock-api-libphp`
+5. Select "Creative Cloud" -> "Creative SDK" Adobe service
 
-    composer require astock/stock-api-libphp
+![image](https://user-images.githubusercontent.com/2028541/70395171-ff592100-19f3-11ea-995a-92d7fc5b1229.png)
 
-# Adobe Stock API Setup
+6. Fill the "Integration Details" form. Use the following information:
 
-## Generating the API Keys
-
-In order to use Adobe APIs you need to have an [adobe.io Console](https://console.adobe.io) account. 
-
-Next, create a new integration to obtain an `Api-Key` and `Private Key` which are required to make requests to Adobe services.
-
-![Screenshot 2019-07-28 at 20 52 23](https://user-images.githubusercontent.com/1080386/62012145-426bd380-b17a-11e9-98e1-3f94704d37a6.png)
-
-Select the `Creative SDK` option. `magento/adobe-stock-integration` does not currently support `Adobe Stock` because of missing several important features.
-
-![image](https://user-images.githubusercontent.com/39480008/65178209-de78d380-da75-11e9-922a-9711255eb2ff.png)
-
-![image](https://user-images.githubusercontent.com/1080386/62152246-0e1f2100-b2fa-11e9-8e68-14ab46709a02.png)
-
-The correct value to use for the redirect URI depends on your Magento instance. The URI will look like:
-
-    ${HOST}/${ADMIN_URI}/adobe_ims/oauth/callback/
+ - Platform: Web
+ - Default redirect URI: https://${HOST}/${ADMIN_URI}/adobe_ims/oauth/callback/
+ - Redirect URI pattern: https://${HOST}/${ADMIN_URI}/adobe_ims/oauth/callback/.* (add a forward slach "\" before each dot in the hostname)
 
 Where `${HOST}` is your magento2 instance's fully qualified domain name (i.e. https://magento2.test) and `${ADMIN_URI}` is your instance's admin URI (can be retrieved by running `magento info:adminuri`).
 
-The redirect URI pattern is the same as your redirect URI with two changes:
-
-1. Any periods (`.`) need to be escaped with two backslashes.
-2. You will need to add `.*` to the end of the pattern.
-
 For example, if your redirect URI is `https://magento2.test/admin_wa7h9n/adobe_ims/oauth/callback/`, your redirect URI pattern will be `https://magento2\\.test/admin_wa7h9n/adobe_ims/oauth/callback/.*`.
 
-## Using the API Keys
+![image](https://user-images.githubusercontent.com/2028541/70395270-f9177480-19f4-11ea-8d0a-1a8268fdf706.png)
 
-Use the `Api-Key` and `Private Key` generated in the previous step to fill out the system configuration form in your Magento instance(Stores -> Configuration -> Advanced -> System -> Adobe Stock Integration).
-![image](https://user-images.githubusercontent.com/52645/66237868-23327a80-e6c4-11e9-9252-60af7143c445.png)
+7. Once the integration is created copy the "API Key" and "Client Secret" to corresponding fields in Magento System Configuration: `Stores -> Configuration -> Advanced -> System -> Adobe Stock Integration`
+
+![image](https://user-images.githubusercontent.com/2028541/70395311-485da500-19f5-11ea-9017-b89df7038571.png)
