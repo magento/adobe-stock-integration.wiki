@@ -116,7 +116,7 @@ In order to improve the developer experience when working with this repository s
 
 In order to use Adobe APIs you need to have an [adobe.com](https://adobe.com) account.
 
-1. Login to [console.adobe.io](https://https://console.adobe.io/)
+1. Login to [console.adobe.io](https://console.adobe.io/)
 
 2. Open Integrations tab using a link in the header or go to [console.adobe.io/integrations](https://console.adobe.io/integrations)
 
