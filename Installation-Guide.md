@@ -26,15 +26,19 @@ The current repository contains modules that belong to Adobe Stock Integration f
 
 4. Install the Adobe Stock PHP SDK (required dependency) `adobe/stock-api-libphp` via composer
 
+    ```
     composer require astock/stock-api-libphp
+    ```
 
 5. Ensure Adobe Stock Integration modules are enabled `bin/magento module:status` / `bin/magento module:enable` (https://devdocs.magento.com/guides/v2.3/extension-dev-guide/build/enable-module.html).
 
 6. Install/Upgrade the database
 
+    ```
     bin/magento setup:install ...
     or
     bin/magento setup:upgrade
+    ````
 
 ## Installation as a composer package
 
