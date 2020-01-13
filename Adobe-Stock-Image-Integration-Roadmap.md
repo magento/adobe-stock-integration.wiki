@@ -74,6 +74,8 @@ Phase 3 - **Replace watermarked preview with licensed image**
 * [User filters images by their keywords](https://github.com/magento/adobe-stock-integration/issues/725)
 * [User deletes the image contextually](https://github.com/magento/adobe-stock-integration/issues/461)  
 * [User uses pagination to navigate through the images in Media Gallery](https://github.com/magento/adobe-stock-integration/issues/758) 
+* [User optimize the images for supported viewports](https://github.com/magento/adobe-stock-integration/issues/894) 
+[User curates the images for mobile](https://github.com/magento/adobe-stock-integration/issues/893) 
 * User saves filters state as a grid view
 
 # Phase 4 - Spin-off project 
