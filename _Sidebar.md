@@ -1,8 +1,12 @@
 ### Get Started
-  * [Project Maintainers (Contact Us)](https://github.com/magento/adobe-stock-integration/wiki/Maintainers)
   * [Installation Guide](https://github.com/magento/adobe-stock-integration/wiki/Installation-Guide)
-  * [Implementation Guide](https://github.com/magento/adobe-stock-integration/wiki/Implementation-Guide)
   * [Branching Strategy](https://github.com/magento/adobe-stock-integration/wiki/Branching-Strategy)
+  * [Implementation Guide](https://github.com/magento/adobe-stock-integration/wiki/Implementation-Guide)
+
+### Contact us
+ - [**#adobe-stock** channel in Slack](https://opensource.magento.com/slack)
+ - [Weekly Public Meeting, Tuesday, 17:00 Dublin time](https://github.com/magento/adobe-stock-integration/wiki/Weekly-Public-Meeting)
+ - [Project Maintainers (Contact Us)](https://github.com/magento/adobe-stock-integration/wiki/Maintainers)
 
 ### General Project Overview
   * [Roadmap and Stories](https://github.com/magento/adobe-stock-integration/wiki/Adobe-Stock-Image-Integration-Roadmap)
@@ -21,13 +25,3 @@
   * [Authentication](https://github.com/magento/adobe-stock-integration/wiki/Adobe-Stock-OAuth)
   * [Save Licensed Image Design](https://github.com/magento/adobe-stock-integration/wiki/Save-Licensed-Image-Design)
   * [Add value/filter to Media Gallery](https://github.com/magento/adobe-stock-integration/wiki/Adding-values-filters-to-media-gallery-grid)
-
-### Weekly Public Meeting:
-
- - Tuesday, 19:00 Dublin time
- - [Conference link](https://bluejeans.com/928607871)
- - [More details](https://github.com/magento/adobe-stock-integration/wiki/Weekly-Public-Meeting)
-
-### Slack:
- - [Join us](http://tinyurl.com/engcom-slack)
- - [#adobe-stock](https://magentocommeng.slack.com/messages/CJLSYEPFA)
