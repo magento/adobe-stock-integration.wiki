@@ -1,4 +1,4 @@
-### Get Started
+### Getting Started
   * [Installation Guide](https://github.com/magento/adobe-stock-integration/wiki/Installation-Guide)
   * [Branching Strategy](https://github.com/magento/adobe-stock-integration/wiki/Branching-Strategy)
   * [Implementation Guide](https://github.com/magento/adobe-stock-integration/wiki/Implementation-Guide)
@@ -8,17 +8,19 @@
  - [Weekly Public Meeting, Tuesday, 17:00 Dublin time](https://github.com/magento/adobe-stock-integration/wiki/Weekly-Public-Meeting)
  - [Project Maintainers (Contact Us)](https://github.com/magento/adobe-stock-integration/wiki/Maintainers)
 
-### General Project Overview
+### Project Design
   * [Roadmap and Stories](https://github.com/magento/adobe-stock-integration/wiki/Adobe-Stock-Image-Integration-Roadmap)
   * [Visual Design](https://github.com/magento/adobe-stock-integration/wiki/Visual-Design)
+
+### Project Quality
+  * [Running Project Tests](https://github.com/magento/adobe-stock-integration/wiki/Run-the-Tests)
+  * [Test Coverage](https://github.com/magento/adobe-stock-integration/wiki/Test-coverage)
+
+### Technical Documentation
   * [Modules](https://github.com/magento/adobe-stock-integration/wiki/Modules)
   * [Database](https://github.com/magento/adobe-stock-integration/wiki/Database)
   * [Web API](https://github.com/magento/adobe-stock-integration/wiki/Web-API)
   * [Service Contracts](https://github.com/magento/adobe-stock-integration/wiki/Service-Contracts)
-  * [Running Project Tests](https://github.com/magento/adobe-stock-integration/wiki/Run-the-Tests)
-  * [Test Coverage](https://github.com/magento/adobe-stock-integration/wiki/Test-coverage)
-
-### Technical Designs and Guidelines
   * [Adobe Stock OAuth](https://github.com/magento/adobe-stock-integration/wiki/Adobe-Stock-OAuth)
   * [Search Design](https://github.com/magento/adobe-stock-integration/wiki/Adobe-Stock-Image-Search-Design)
   * [Save Preview Image Design](https://github.com/magento/adobe-stock-integration/wiki/Save-preview-image-design)
