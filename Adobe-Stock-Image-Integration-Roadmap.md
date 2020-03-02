@@ -14,6 +14,10 @@ Phase 3 - **Replace watermarked preview with licensed image**
 2. License preview image
 3. Replace preview with licensed copy in Media Storage and content pages
 
+Phase 4 - **Optimize Adobe Stock images to use on the website**
+1. Create image renditions
+2. Assign image rendition to use inside the content on a particular breakpoint
+
 # Phase 1 
 
 ![AdobeStockSequense-2](https://user-images.githubusercontent.com/5603216/56696198-c52f4f00-66b0-11e9-9ae0-974f834a2ff6.png)
