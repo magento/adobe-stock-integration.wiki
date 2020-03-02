@@ -81,7 +81,7 @@ Phase 4 - **Optimize Adobe Stock images to use on the website**
 * [User accesses Media Gallery from the Admin Panel main navigation](https://github.com/magento/adobe-stock-integration/issues/937)
 * User saves filters state as a grid view
 
-# Phase 4 - Optimize Adobe Stock images to use on the website 
+# Phase 4
 
 * [User generates image renditions](https://github.com/magento/adobe-stock-integration/issues/894) 
 * [User selects image rendition to use in the content](https://github.com/magento/adobe-stock-integration/issues/900)
