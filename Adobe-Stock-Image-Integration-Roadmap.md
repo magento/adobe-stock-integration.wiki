@@ -76,7 +76,7 @@ Phase 4 - **Optimize Adobe Stock images to use on the website**
 * [User filters images by the upload date](https://github.com/magento/adobe-stock-integration/issues/756)
 * [User filters images by the modified date](https://github.com/magento/adobe-stock-integration/issues/757)
 * [User filters images by their keywords](https://github.com/magento/adobe-stock-integration/issues/725)
-* [User deletes the image contextually](https://github.com/magento/adobe-stock-integration/issues/461)  
+* [User deletes images in bulk](https://github.com/magento/adobe-stock-integration/issues/461)  
 * [User uses pagination to navigate through the images in Media Gallery](https://github.com/magento/adobe-stock-integration/issues/758) 
 * [User accesses Media Gallery from the Admin Panel main navigation](https://github.com/magento/adobe-stock-integration/issues/937)
 * User saves filters state as a grid view
