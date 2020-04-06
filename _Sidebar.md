@@ -16,7 +16,11 @@
   * [Running Project Tests](https://github.com/magento/adobe-stock-integration/wiki/Run-the-Tests)
   * [Test Coverage](https://github.com/magento/adobe-stock-integration/wiki/Test-coverage)
 
-### Technical Documentation
+### Media Gallery Tech Docs
+  * [Adding value/filter](https://github.com/magento/adobe-stock-integration/wiki/Adding-values-filters-to-media-gallery-grid)
+ * [Indexing](https://github.com/magento/adobe-stock-integration/wiki/Media-Gallery-Indexing)
+
+### Adobe Stock Tech Docs
   * [Modules](https://github.com/magento/adobe-stock-integration/wiki/Modules)
   * [Database](https://github.com/magento/adobe-stock-integration/wiki/Database)
   * [Web API](https://github.com/magento/adobe-stock-integration/wiki/Web-API)
@@ -26,4 +30,3 @@
   * [Save Preview Image Design](https://github.com/magento/adobe-stock-integration/wiki/Save-preview-image-design)
   * [Authentication](https://github.com/magento/adobe-stock-integration/wiki/Adobe-Stock-OAuth)
   * [Save Licensed Image Design](https://github.com/magento/adobe-stock-integration/wiki/Save-Licensed-Image-Design)
-  * [Add value/filter to Media Gallery](https://github.com/magento/adobe-stock-integration/wiki/Adding-values-filters-to-media-gallery-grid)
