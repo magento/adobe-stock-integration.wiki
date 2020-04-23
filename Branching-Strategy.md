@@ -2,7 +2,8 @@
 
 | Branch          | Purpose                                                      |
 |-----------------|--------------------------------------------------------------|
-| develop         | Initial development (Milestones 1 and 2)                     |
-| 1.0.0-release   | Branch for initial release together with Magento 2.3.4       |
-| 1.0-develop     | Branch for developing patches for the initial 1.0.0 release  |
-| 1.1-develop     | Development for the next version (Milestone 3) functionality |
+| 1.0.0-release   | Initial 1.0.0 release (Magento 2.3.4)                        |
+| 1.0.1-release   | 1.0.1 release (Magento 2.3.5)                                |
+| 1.0-develop     | 1.0.x versions development (Magento >2.3.5)                  |
+| 1.1.0-develop   | Development for the 1.1.0 release (Magento 2.4.0)            |
+| 1.1-develop     | Development for the next version (Milestone 4) functionality |
