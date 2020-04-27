@@ -83,7 +83,8 @@ Phase 4 - **Optimize Adobe Stock images to use on the website**
 
 # Phase 4
 * [Magento extracts image meta data from file](https://github.com/magento/adobe-stock-integration/issues/1183)
-* [User sees pages where assets are used in]()
+* [User sees entities where asset is used in](https://github.com/magento/adobe-stock-integration/issues/1292)
+* User filters images that are not used in the content 
 * [User filters images by the pages they used in](https://github.com/magento/adobe-stock-integration/issues/1059)
 * [User filters images by the blocks/dynamic blocks they used in](https://github.com/magento/adobe-stock-integration/issues/1291)
 * [User sets the image rendition parameters for all breakpoints](https://github.com/magento/adobe-stock-integration/issues/1287)
