@@ -89,6 +89,7 @@ Phase 4 - **Optimize Adobe Stock images to use on the website**
 * [User inserts image rendition to the content with text area + Insert image button](https://github.com/magento/adobe-stock-integration/issues/1286)
 * [User inserts image rendition to the content with TinyMCE](https://github.com/magento/adobe-stock-integration/issues/1289)
 * [User inserts image rendition to the content with Page Builder]
+* [User sets the image rendition parameters separately for each breakpoint](https://github.com/magento/adobe-stock-integration/issues/1290)
 * [User creates image renditions for particular image](https://github.com/magento/adobe-stock-integration/issues/894) 
 * [User selects image rendition to use in the content](https://github.com/magento/adobe-stock-integration/issues/900)
 * [Images are processed and served by external services](https://github.com/magento/adobe-stock-integration/issues/893) 
