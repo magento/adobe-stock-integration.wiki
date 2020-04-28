@@ -14,9 +14,16 @@ Phase 3 - **Replace watermarked preview with licensed image**
 2. License preview image
 3. Replace preview with licensed copy in Media Storage and content pages
 
-Phase 4 - **Optimize Adobe Stock images to use on the website**
-1. Create image renditions
-2. Assign image rendition to use inside the content on a particular breakpoint
+Phase 4 - **Filter images by area they are used in Magento storefront**
+1. Filter images that are not used in the content
+2. Filter images used in the content space
+3. Filter images used in catalog space 
+
+Phase 5 - **Optimize Adobe Stock images to use on the website**
+1. Programmatically generate web optimized image rendition based on configuration parameters  
+2. Programmatically generate image source set
+3. User creates image rendition for individual images 
+2. User selects image rendition to use inside the content on a particular breakpoint
 
 # Phase 1 
 
@@ -82,19 +89,25 @@ Phase 4 - **Optimize Adobe Stock images to use on the website**
 * User saves filters state as a grid view
 
 # Phase 4
+## Iteration 1 - Filter images used in content space
 * [Magento extracts image meta data from file](https://github.com/magento/adobe-stock-integration/issues/1183)
 * [User sees entities where asset is used in](https://github.com/magento/adobe-stock-integration/issues/1292)
 * User filters images that are not used in the content 
 * [User filters images by the pages they used in](https://github.com/magento/adobe-stock-integration/issues/1059)
 * [User filters images by the blocks/dynamic blocks they used in](https://github.com/magento/adobe-stock-integration/issues/1291)
+
+# Phase 5
+## Iteration 1 - Programmatically generate web optimized image rendition based on configuration parameters 
 * [User sets the image rendition parameters for all breakpoints](https://github.com/magento/adobe-stock-integration/issues/1287)
 * [User inserts image rendition to the content with text area + Insert image button](https://github.com/magento/adobe-stock-integration/issues/1286)
 * [User inserts image rendition to the content with TinyMCE](https://github.com/magento/adobe-stock-integration/issues/1289)
 * [User inserts image rendition to the content with Page Builder]
+## Iteration 2 - Programmatically generate image source set
 * [User sets the image rendition parameters separately for each breakpoint](https://github.com/magento/adobe-stock-integration/issues/1290)
 * [User inserts image source set to the content with text area + Insert image button]
 * [User inserts image source set to the content with TinyMCE]
 * [User inserts image source set to the content with Page Builder]
+## Iteration 3 - User creates image rendition for individual images and selects a rendition to use on each breakpoint 
 * [User creates image renditions for particular image](https://github.com/magento/adobe-stock-integration/issues/894) 
 * [User selects image rendition to use in the content](https://github.com/magento/adobe-stock-integration/issues/900)
 * [Images are processed and served by external services](https://github.com/magento/adobe-stock-integration/issues/893) 
