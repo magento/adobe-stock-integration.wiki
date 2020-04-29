@@ -78,12 +78,10 @@ Phase 5 - **Optimize Adobe Stock images to use on the website**
 * [User views stock license status in Media Gallery grid](https://github.com/magento/adobe-stock-integration/issues/430) 
 * [User views limited image information from the image grid in Media Gallery](https://github.com/magento/adobe-stock-integration/issues/460)
 * [User sees pages the image is used in Magento](https://github.com/magento/adobe-stock-integration/issues/717) 
-* [User edits image attributes in Media Gallery](https://github.com/magento/adobe-stock-integration/issues/724)
 * [User filters images by the license status](https://github.com/magento/adobe-stock-integration/issues/755)
 * [User filters images by the upload date](https://github.com/magento/adobe-stock-integration/issues/756)
 * [User filters images by the modified date](https://github.com/magento/adobe-stock-integration/issues/757)
 * [User filters images by their keywords](https://github.com/magento/adobe-stock-integration/issues/725)
-* [User deletes images in bulk](https://github.com/magento/adobe-stock-integration/issues/461)  
 * [User uses pagination to navigate through the images in Media Gallery](https://github.com/magento/adobe-stock-integration/issues/758) 
 * [User accesses Media Gallery from the Admin Panel main navigation](https://github.com/magento/adobe-stock-integration/issues/937)
 * User saves filters state as a grid view
@@ -95,6 +93,9 @@ Phase 5 - **Optimize Adobe Stock images to use on the website**
 * User filters images that are not used in the content 
 * [User filters images by the pages they used in](https://github.com/magento/adobe-stock-integration/issues/1059)
 * [User filters images by the blocks/dynamic blocks they used in](https://github.com/magento/adobe-stock-integration/issues/1291)
+* [User edits image attributes in Media Gallery](https://github.com/magento/adobe-stock-integration/issues/724)
+* [User deletes images in bulk](https://github.com/magento/adobe-stock-integration/issues/461)  
+* Used in Dynamic Blocks (ee extension)
 
 # Phase 5
 ## Iteration 1 - Programmatically generate web optimized image rendition based on configuration parameters 
