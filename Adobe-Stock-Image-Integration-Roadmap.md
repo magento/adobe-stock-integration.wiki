@@ -92,7 +92,7 @@ Phase 5 - **Optimize Adobe Stock images to use on the website**
 * [User edits image attributes in Media Gallery](https://github.com/magento/adobe-stock-integration/issues/724)
 * [User sees entities where asset is used in](https://github.com/magento/adobe-stock-integration/issues/1292)
 * User filters images that are not used in the content 
-* User deletes image from Media Gallery 
+* [User sees warning when deleting image if it's used on storefront](https://github.com/magento/adobe-stock-integration/issues/1310)
 * [User deletes images in bulk from Media Gallery](https://github.com/magento/adobe-stock-integration/issues/461)  
 * [User filters images by the pages they used in](https://github.com/magento/adobe-stock-integration/issues/1059)
 * [User filters images by the blocks/dynamic blocks they used in](https://github.com/magento/adobe-stock-integration/issues/1291)
