@@ -82,9 +82,11 @@ The current repository contains modules that belong to Adobe Stock Integration f
 
 7. Install/Upgrade the database
 
+    ```
     bin/magento setup:install ...
     or
     bin/magento setup:upgrade
+    ````
 
 At this point, all of the `adobe-stock-integration` modules are symlinked inside the `vendor` directory, which allows both running a Magento installation with additional modules as well as doing development using the standard git workflow.
 
