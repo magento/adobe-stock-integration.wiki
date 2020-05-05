@@ -3,6 +3,8 @@ The current repository contains modules that belong to Adobe Stock Integration f
 
 # Development setup
 
+There are two options of installation that you can choose depending on your preference: modman or composer, see below.
+
 ## Installation via modman
 
 1.  Clone the [`magento2` git repository](https://github.com/magento/magento2) and check out the `2.4-develop` branch. Checking out any `2.4` release tags should work fine as well.
