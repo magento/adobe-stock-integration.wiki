@@ -1,5 +1,6 @@
 ### Getting Started
   * [Installation Guide](https://github.com/magento/adobe-stock-integration/wiki/Installation-Guide)
+  * [Get API Keys](https://github.com/magento/adobe-stock-integration/wiki/Get-API-keys)
   * [Branching Strategy](https://github.com/magento/adobe-stock-integration/wiki/Branching-Strategy)
   * [Implementation Guide](https://github.com/magento/adobe-stock-integration/wiki/Implementation-Guide)
 
