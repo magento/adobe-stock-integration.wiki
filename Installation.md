@@ -110,3 +110,8 @@ In order to improve the developer experience when working with this repository s
    git update-index --no-skip-worktree composer.json
    git update-index --no-skip-worktree composer.lock
    ```
+
+## Configuration
+
+1. Enable "Enhanced Media Gallery" in Magento Configuration: `Stores -> Configuration -> Advanced -> System -> Enhanced Media Gallery` (or `bin/magento config:set system/media_gallery/enabled 1`)
+2. Populate the Adobe Stock API keys: [Get API Keys](https://github.com/magento/adobe-stock-integration/wiki/Get-API-keys)
