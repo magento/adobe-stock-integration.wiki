@@ -5,7 +5,7 @@ The current repository contains modules that belong to Adobe Stock Integration f
 
 ## Installation via modman
 
-1.  Clone the [`magento2` git repository](https://github.com/magento/magento2) and check out the `2.3-develop` branch. Checking out any `2.3` release tags should work fine as well.
+1.  Clone the [`magento2` git repository](https://github.com/magento/magento2) and check out the `2.4-develop` branch. Checking out any `2.4` release tags should work fine as well.
 
     ```bash
     git clone git@github.com:magento/magento2.git .
@@ -42,7 +42,7 @@ The current repository contains modules that belong to Adobe Stock Integration f
 
 ## Installation as a composer package
 
-1.  Clone the [`magento2` git repository](https://github.com/magento/magento2) and check out the `2.3-develop` branch. You may also check out and use any `2.3` release tags.
+1.  Clone the [`magento2` git repository](https://github.com/magento/magento2) and check out the `2.4-develop` branch. You may also check out and use any `2.4` release tags.
 
     ```bash
     git clone git@github.com:magento/magento2.git .
