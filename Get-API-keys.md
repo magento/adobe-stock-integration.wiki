@@ -16,14 +16,19 @@ In order to use Adobe APIs you need to have an [adobe.com](https://adobe.com) ac
 
 ![image](https://user-images.githubusercontent.com/2028541/81056673-d49bc780-8ec2-11ea-9469-34ee8e2fc960.png)
 
-5. Select **"Oauth 2.0 Web"** platform, specify the **Redirect URI pattern** `https://<hostname>/<backend_frontname>/adobe_ims/oauth/callback/.*` (wildcard at the end to handle the Magento admin panel secret key) and save the API
+5. Select **"Oauth 2.0 Web"** platform
+
+ - Specify the **Redirect URI**: `https://<hostname>/<backend_frontname>/adobe_ims/oauth/callback/`
+ - Specify the **Redirect URI pattern**: `https://<hostname>/<backend_frontname>/adobe_ims/oauth/callback/.*` escape any dots in the hostname with preceding `\\` (wildcard at the end to handle the Magento admin panel secret key)
+
+6. Save the configured API
 
 ![image](https://user-images.githubusercontent.com/2028541/81057127-bc787800-8ec3-11ea-979c-432e9483fca4.png)
 
-6. Finally copy the **Client ID** and **Client Secret** keys from the created project
+7. Finally copy the **Client ID** and **Client Secret** keys from the created project
 
 ![image](https://user-images.githubusercontent.com/2028541/81057300-111bf300-8ec4-11ea-937e-20db5ad460f0.png)
 
-7. Save the keys in the corresponding fields in Magento Stores Configuration: `Stores -> Configuration -> Advanced -> System -> Adobe Stock Integration`
+8. Save the keys in the corresponding fields in Magento Stores Configuration: `Stores -> Configuration -> Advanced -> System -> Adobe Stock Integration`
 
 ![image](https://user-images.githubusercontent.com/2028541/70395311-485da500-19f5-11ea-9017-b89df7038571.png)
