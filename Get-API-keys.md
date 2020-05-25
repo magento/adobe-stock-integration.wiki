@@ -23,7 +23,7 @@ In order to use Adobe APIs you need to have an [adobe.com](https://adobe.com) ac
 
 6. Save the configured API
 
-![image](https://user-images.githubusercontent.com/2028541/81057127-bc787800-8ec3-11ea-979c-432e9483fca4.png)
+![image](https://user-images.githubusercontent.com/2028541/82827900-d9431280-9ea7-11ea-832c-4d31bab73f15.png)
 
 7. Finally copy the **Client ID** and **Client Secret** keys from the created project
 
