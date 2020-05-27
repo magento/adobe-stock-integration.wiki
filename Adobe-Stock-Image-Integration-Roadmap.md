@@ -91,12 +91,11 @@ Phase 5 - **Optimize Adobe Stock images to use on the website**
 * [Magento extracts image meta data from file](https://github.com/magento/adobe-stock-integration/issues/1183)
 * [User edits image attributes in Media Gallery](https://github.com/magento/adobe-stock-integration/issues/724)
 * [User sees entities where asset is used in](https://github.com/magento/adobe-stock-integration/issues/1292)
-* User filters images that are not used in the content 
+* [User filters images that are not used in the content](https://github.com/magento/adobe-stock-integration/issues/1059)
 * [User sees warning when deleting image if it's used on storefront](https://github.com/magento/adobe-stock-integration/issues/1310)
 * [User deletes images in bulk from Media Gallery](https://github.com/magento/adobe-stock-integration/issues/461)  
-* [User filters images by the pages they used in](https://github.com/magento/adobe-stock-integration/issues/1059)
-* [User filters images by the blocks/dynamic blocks they used in](https://github.com/magento/adobe-stock-integration/issues/1291)
-* Used in Dynamic Blocks (ee extension)
+* [User filters images by the area they used in](https://github.com/magento/adobe-stock-integration/issues/1291)
+
 
 # Phase 5
 ## Iteration 1 - Programmatically generate web optimized image rendition based on configuration parameters 
