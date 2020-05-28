@@ -1,11 +1,19 @@
-# Magento Adobe Stock Integration branching strategy
+## Branch naming strategy
 
-| Branch          | Purpose                                                      |
-|-----------------|--------------------------------------------------------------|
-| 1.0.0-develop   | Development for Magento 2.3.4-x versions development         |
-| 1.0.0-release   | Initial 1.0.0 release (Magento 2.3.4)                        |
-| 1.0.1-release   | 1.0.1 release (Magento 2.3.5)                                |
-| 1.0.1-develop   | Development for Magento 2.3.5-x versions development         |
-| 1.0-develop     | 1.0.x versions development (Magento >2.3.5)                  |
-| 2.0.0-develop   | Development for the 2.0.0 release (Magento 2.4.0)            |
-| 2.0-develop     | Development for the next version (Milestone 4) functionality |
+| Branch Name             | Purpose                                                      |
+|-------------------------|--------------------------------------------------------------|
+| {version}-develop       | Development branch - the pull request should be created towards develop branches |
+| {version}-master       | Stable branch. Updated from develop branch regulary in sync with Magento mainline   |
+| {version}-release    | Release branch, includes versions in composer.json, corresponds to published package  |
+| {version}-alpha{number} | Alpha release branch corresponds to alpha packages         |
+| {version}-beta{number}  | Beta release branch corresponds to alpha packages                |
+
+## Branches list
+
+| Development     | Master        | Release       | Magento version|
+|-----------------|---------------|---------------|----------------|
+| 1.0.0-develop   | 1.0.0-master | 1.0.0-release | 2.3.4           |
+| 1.0.1-develop   | 1.0.1-master | 1.0.1-release | 2.3.5           |
+| 1.0-develop     | 1.0-master   | N/A           | 2.3.X           |
+| 2.0.0-develop   | 2.0.0-master | 2.0.0-release | 2.4.0           |
+| 2.0-develop     | 2.0-master   | N/A           | 2.4.X           |
