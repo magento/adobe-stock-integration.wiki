@@ -6,7 +6,7 @@
 | {version}-master       | Stable branch. Updated from develop branch regulary in sync with Magento mainline   |
 | {version}-release    | Release branch, includes versions in composer.json, corresponds to published package  |
 | {version}-alpha{number} | Alpha release branch corresponds to alpha packages         |
-| {version}-beta{number}  | Beta release branch corresponds to alpha packages                |
+| {version}-beta{number}  | Beta release branch corresponds to beta packages                |
 
 ## Branches list
 
