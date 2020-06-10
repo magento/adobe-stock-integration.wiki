@@ -10,6 +10,8 @@ MediaGalleryMetadata module should provide an ability to update the metadata sto
 
 ## API
 
+![image](https://user-images.githubusercontent.com/2028541/84270841-39ca8480-ab23-11ea-8915-d109931e2afc.png)
+
 Two API service and one data interfaces should be introduced in the `Magento\MediaGalleryMetadataApi` module and implemented in `Magento\MediaGalleryMetadata` module.
 
 Data:
