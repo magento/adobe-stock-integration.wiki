@@ -10,7 +10,7 @@ MediaGalleryMetadata module should provide an ability to update the metadata sto
 
 ## API
 
-![image](https://user-images.githubusercontent.com/2028541/84270841-39ca8480-ab23-11ea-8915-d109931e2afc.png)
+![image](https://user-images.githubusercontent.com/2028541/84306403-57afdd80-ab53-11ea-9199-a36b0a2194ff.png)
 
 Two API service and one data interfaces should be introduced in the `Magento\MediaGalleryMetadataApi` module and implemented in `Magento\MediaGalleryMetadata` module.
 
@@ -23,8 +23,8 @@ Data:
 
 Services:
 
- - `GetMetadataInterace::execute(string $content): MetadataInterface` retrieve the metadata from the file content
- - `SaveMetadataInterace::execute(string $path, MetadataInterface $metadata): void` update the metadata of the file
+ - `ExtractMetadataInterace::execute(string $content): MetadataInterface` retrieve the metadata from the file content
+ - `AddMetadataInterace::execute(string $content, MetadataInterface $metadata): string` update the metadata in the content
 
 ## Exceptions
 
