@@ -87,7 +87,7 @@ Phase 5 - **Optimize Adobe Stock images to use on the website**
 * User saves filters state as a grid view
 
 # Phase 4
-## Iteration 1 - Filter images used in content space
+## Iteration 1 - Filter images used in Magento Storefront 
 * [Magento extracts image meta data from file](https://github.com/magento/adobe-stock-integration/issues/1183)
 * [User edits image attributes in Media Gallery](https://github.com/magento/adobe-stock-integration/issues/724)
 * [User sees entities where asset is used in](https://github.com/magento/adobe-stock-integration/issues/1292)
