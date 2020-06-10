@@ -31,3 +31,4 @@
   * [Save Preview Image Design](https://github.com/magento/adobe-stock-integration/wiki/Save-preview-image-design)
   * [Authentication](https://github.com/magento/adobe-stock-integration/wiki/Adobe-Stock-OAuth)
   * [Save Licensed Image Design](https://github.com/magento/adobe-stock-integration/wiki/Save-Licensed-Image-Design)
+  * [Metadata Processing](https://github.com/magento/adobe-stock-integration/wiki/Technical-Design:-Images-metadata-processing)
