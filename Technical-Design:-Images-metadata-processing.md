@@ -35,7 +35,9 @@ Services:
 Magento media gallery supports jpeg, gif and png formats
 
 JPEG images can have the metadata saved in EXIF, XMP and IPTC formats.
+
 PNG images can have the metadata saved in EXIF, XMP and IPTC formats.
+
 GIF images can have the metadata saved only in XMP format.
 
 ## Implementation
