@@ -14,7 +14,7 @@ Phase 3 - **Replace watermarked preview with licensed image**
 2. License preview image
 3. Replace preview with licensed copy in Media Storage and content pages
 
-Phase 4 - **Filter images by area they are used in Magento storefront**
+Phase 4 - **Manage images in Media Gallery**
 1. Filter images that are not used in the content
 2. Filter images used in the content space
 3. Filter images used in catalog space 
