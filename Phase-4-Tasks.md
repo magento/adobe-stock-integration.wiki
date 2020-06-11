@@ -1,4 +1,4 @@
-Magento extracts image meta data from file
+[Magento extracts image meta data from file](https://github.com/magento/adobe-stock-integration/issues/1183)
  - Add description filed to media asset
  - Create MediaGalleryMetadata and MediaGalleryMetadataApi modules
  - Create Exif reader
@@ -12,7 +12,7 @@ Magento extracts image meta data from file
  - Get metadata from file on image uploading
  - Save metadata to file on editing (depends on Edit attributes story)
 
-User edits image attributes in Media Gallery
+[User edits image attributes in Media Gallery](https://github.com/magento/adobe-stock-integration/issues/724)
  - SaveAssetsKeywordsInterface to delete keywords that are linked to the asset but not provided in the argument
  - Create an endpoint for saving asset attributes
  - Create a form for editing attributes on side panel opening from image details
@@ -20,7 +20,7 @@ User edits image attributes in Media Gallery
 [User sees warning when deleting image if it's used on storefront](https://github.com/magento/adobe-stock-integration/issues/1310)
  - [Add used in information to the warning](https://github.com/magento/adobe-stock-integration/issues/1390)
 
-User sees entities where asset is used in
+[User sees entities where asset is used in](https://github.com/magento/adobe-stock-integration/issues/1292)
  - Add ability to set the filters on UI grid via GET parameters of request (requires investigation)
  - Add asset filter to product grid
  - Add asset filter to cms page grid
@@ -29,7 +29,7 @@ User sees entities where asset is used in
  - Add asset filter to category grid
  - Add links to grids to the image details panel
 
-User filters images by the area they used in
+[User filters images by the area they used in](https://github.com/magento/adobe-stock-integration/issues/1291)
  - Update media gallery data provider to utilize collection processor and migrate current filters/joins
  - Introduce Used In filter
  - Introduce Store view filter
@@ -39,14 +39,14 @@ User filters images by the area they used in
  - Introduce User In Pages filter
  - Introduce User In Blocks filter
 
-User filters images that are not used in the content
+[User filters images that are not used in the content](https://github.com/magento/adobe-stock-integration/issues/1059)
  - Add "No used anywhere" option to the Used In filter
 
-User finds image duplicates
+[User finds image duplicates](https://github.com/magento/adobe-stock-integration/wiki/Adobe-Stock-Image-Integration-Roadmap)
  - Add hash field to the asset
  - Add duplicated images filter
 
-User deletes images in bulk from Media Gallery
+[User deletes images in bulk from Media Gallery](https://github.com/magento/adobe-stock-integration/issues/461)
  - Introduce the mode context to the media gallery UI (two available modes by default: regular and massaction) mode switching should be done by toolbar buttons
  - Introduce the ability to select multiple images in the massaction mode
  - Add indication of number of selected records to massaction mode
