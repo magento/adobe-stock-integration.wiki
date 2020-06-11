@@ -42,7 +42,7 @@
 [User filters images that are not used in the content](https://github.com/magento/adobe-stock-integration/issues/1059)
  - Add "No used anywhere" option to the Used In filter
 
-[User finds image duplicates](https://github.com/magento/adobe-stock-integration/wiki/Adobe-Stock-Image-Integration-Roadmap)
+User finds image duplicates
  - Add hash field to the asset
  - Add duplicated images filter
 
