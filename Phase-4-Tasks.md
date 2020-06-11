@@ -1,5 +1,4 @@
 [Magento extracts image meta data from file](https://github.com/magento/adobe-stock-integration/issues/1183)
- - Add description filed to media asset
  - Create MediaGalleryMetadata and MediaGalleryMetadataApi modules
  - Create Exif reader
  - Create Xmp reader
@@ -13,6 +12,7 @@
  - Save metadata to file on editing (depends on Edit attributes story)
 
 [User edits image attributes in Media Gallery](https://github.com/magento/adobe-stock-integration/issues/724)
+ - Add description filed to media asset
  - [SaveAssetsKeywordsInterface to delete keywords that are linked to the asset but not provided in the argument](https://github.com/magento/adobe-stock-integration/issues/1391)
  - Create an endpoint for saving asset attributes
  - Create a form for editing attributes on side panel opening from image details
