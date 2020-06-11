@@ -8,7 +8,7 @@
  - Create IPTC writer
  - Create GetMetadataInterface implementation
  - Create AddMetadataInterface implementation
- - Get metadata from file on image uploading
+ - Get metadata from file on image uploading (media gallery & framework unloaders).
  - Save metadata to file on editing (depends on Edit attributes story & Add description filed to media asset)
  - Add metadata to synchronization process
 
