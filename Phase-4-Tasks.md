@@ -12,7 +12,8 @@
  - Save metadata to file on editing (depends on Edit attributes story & Add description filed to media asset)
 
 [User edits image attributes in Media Gallery](https://github.com/magento/adobe-stock-integration/issues/724)
- - Add description filed to media asset
+ - Add `description` and `hash` fields to media asset (P1)
+ - Populate value when saving image from Adobe Stock
  - [SaveAssetsKeywordsInterface to delete keywords that are linked to the asset but not provided in the argument](https://github.com/magento/adobe-stock-integration/issues/1391)
  - Create an endpoint for saving asset attributes
  - Create a form for editing attributes on side panel opening from image details
@@ -42,8 +43,7 @@
 [User filters images that are not used in the content](https://github.com/magento/adobe-stock-integration/issues/1059)
  - Add "No used anywhere" option to the Used In filter
 
-User finds image duplicates
- - Add hash field to the asset
+User finds image duplicates (depends on `hash` field)
  - Add duplicated images filter
 
 [User deletes images in bulk from Media Gallery](https://github.com/magento/adobe-stock-integration/issues/461)
