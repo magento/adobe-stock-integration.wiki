@@ -11,10 +11,12 @@ Magento extracts image meta data from file
  - Create AddMetadataInterface implementation
  - Get metadata from file on image uploading
  - Save metadata to file on editing (depends on Edit attributes story)
+
 User edits image attributes in Media Gallery
  - SaveAssetsKeywordsInterface to delete keywords that are linked to the asset but not provided in the argument
  - Create an endpoint for saving asset attributes
  - Create a form for editing attributes on side panel opening from image details
+
 User sees entities where asset is used in
  - Add ability to set the filters on UI grid via GET parameters of request (requires investigation)
  - Add asset filter to product grid
@@ -23,8 +25,10 @@ User sees entities where asset is used in
  - Add Category grid page
  - Add asset filter to category grid
  - Add links to grids to the image details panel
+
 User sees warning when deleting image if it's used on storefront
  - Add used in information to the warning
+
 User deletes images in bulk from Media Gallery
  - Introduce the mode context to the media gallery UI (two available modes by default: regular and massaction) mode switching should be done by toolbar buttons
  - Introduce the ability to select multiple images in the massaction mode
@@ -32,6 +36,7 @@ User deletes images in bulk from Media Gallery
  - Show only Delete and Cancel buttons in massaction mode
  - Remove image context menu in the massaction mode
  - Add selection checkboxes in massaction mode
+
 User filters images by the area they used in
  - Update media gallery data provider to utilize collection processor
  - Introduce Used In filter
@@ -41,11 +46,14 @@ User filters images by the area they used in
  - Introduce User In Categories filter
  - Introduce User In Pages filter
  - Introduce User In Blocks filter
+
 User filters images that are not used in the content
  - Add "No used anywhere" option to the Used In filter
+
 User finds image duplicates
  - Add hash field to the asset
  - Add duplicated images filter
+
 Technical tasks
  - Extact AdobeIms functionality to separate repo
  - Move MediaGallery related modules to magento core
