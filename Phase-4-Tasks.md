@@ -17,6 +17,9 @@ User edits image attributes in Media Gallery
  - Create an endpoint for saving asset attributes
  - Create a form for editing attributes on side panel opening from image details
 
+User sees warning when deleting image if it's used on storefront
+ - Add used in information to the warning
+
 User sees entities where asset is used in
  - Add ability to set the filters on UI grid via GET parameters of request (requires investigation)
  - Add asset filter to product grid
@@ -26,19 +29,8 @@ User sees entities where asset is used in
  - Add asset filter to category grid
  - Add links to grids to the image details panel
 
-User sees warning when deleting image if it's used on storefront
- - Add used in information to the warning
-
-User deletes images in bulk from Media Gallery
- - Introduce the mode context to the media gallery UI (two available modes by default: regular and massaction) mode switching should be done by toolbar buttons
- - Introduce the ability to select multiple images in the massaction mode
- - Add indication of number of selected records to massaction mode
- - Show only Delete and Cancel buttons in massaction mode
- - Remove image context menu in the massaction mode
- - Add selection checkboxes in massaction mode
-
 User filters images by the area they used in
- - Update media gallery data provider to utilize collection processor
+ - Update media gallery data provider to utilize collection processor and migrate current filters/joins
  - Introduce Used In filter
  - Introduce Store view filter
  - Introduce Enabled filter
@@ -53,6 +45,14 @@ User filters images that are not used in the content
 User finds image duplicates
  - Add hash field to the asset
  - Add duplicated images filter
+
+User deletes images in bulk from Media Gallery
+ - Introduce the mode context to the media gallery UI (two available modes by default: regular and massaction) mode switching should be done by toolbar buttons
+ - Introduce the ability to select multiple images in the massaction mode
+ - Add indication of number of selected records to massaction mode
+ - Show only Delete and Cancel buttons in massaction mode
+ - Remove image context menu in the massaction mode
+ - Add selection checkboxes in massaction mode
 
 Technical tasks
  - Extact AdobeIms functionality to separate repo
