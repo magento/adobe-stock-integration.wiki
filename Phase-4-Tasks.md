@@ -9,7 +9,7 @@
  - Create GetMetadataInterface implementation
  - Create AddMetadataInterface implementation
  - Get metadata from file on image uploading
- - Save metadata to file on editing (depends on Edit attributes story)
+ - Save metadata to file on editing (depends on Edit attributes story & Add description filed to media asset)
 
 [User edits image attributes in Media Gallery](https://github.com/magento/adobe-stock-integration/issues/724)
  - Add description filed to media asset
