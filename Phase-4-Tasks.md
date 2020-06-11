@@ -13,7 +13,7 @@
  - Save metadata to file on editing (depends on Edit attributes story)
 
 [User edits image attributes in Media Gallery](https://github.com/magento/adobe-stock-integration/issues/724)
- - SaveAssetsKeywordsInterface to delete keywords that are linked to the asset but not provided in the argument
+ - [SaveAssetsKeywordsInterface to delete keywords that are linked to the asset but not provided in the argument](https://github.com/magento/adobe-stock-integration/issues/1391)
  - Create an endpoint for saving asset attributes
  - Create a form for editing attributes on side panel opening from image details
 
