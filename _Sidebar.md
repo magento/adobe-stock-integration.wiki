@@ -11,8 +11,7 @@
 
 ### Project Roadmap
   * [Roadmap and Stories](https://github.com/magento/adobe-stock-integration/wiki/Adobe-Stock-Image-Integration-Roadmap)
-  * [Phase 4 Tasks](https://github.com/magento/adobe-stock-integration/wiki/Phase-4-Tasks)
-  * [Phase 5 Tasks](https://github.com/magento/adobe-stock-integration/wiki/Phase-5-Tasks)
+  * [2.1.0 Scope](https://github.com/magento/adobe-stock-integration/wiki/2.1.0-Scope)
   * [Visual Design](https://github.com/magento/adobe-stock-integration/wiki/Visual-Design)
 
 ### Project Quality
