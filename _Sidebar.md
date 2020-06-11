@@ -9,8 +9,9 @@
  - [Weekly Public Meeting, Tuesday, 17:00 Dublin time](https://github.com/magento/adobe-stock-integration/wiki/Weekly-Public-Meeting)
  - [Project Maintainers (Contact Us)](https://github.com/magento/adobe-stock-integration/wiki/Maintainers)
 
-### Project Design
+### Project Roadmap
   * [Roadmap and Stories](https://github.com/magento/adobe-stock-integration/wiki/Adobe-Stock-Image-Integration-Roadmap)
+  * [Phase 4 Tasks](https://github.com/magento/adobe-stock-integration/wiki/Phase-4-Tasks)
   * [Visual Design](https://github.com/magento/adobe-stock-integration/wiki/Visual-Design)
 
 ### Project Quality
