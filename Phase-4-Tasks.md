@@ -18,7 +18,7 @@ User edits image attributes in Media Gallery
  - Create a form for editing attributes on side panel opening from image details
 
 User sees warning when deleting image if it's used on storefront
- - Add used in information to the warning
+ - [Add used in information to the warning ](https://github.com/magento/adobe-stock-integration/issues/1390)
 
 User sees entities where asset is used in
  - Add ability to set the filters on UI grid via GET parameters of request (requires investigation)
