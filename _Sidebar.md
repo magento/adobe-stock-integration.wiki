@@ -33,3 +33,4 @@
   * [Authentication](https://github.com/magento/adobe-stock-integration/wiki/Adobe-Stock-OAuth)
   * [Save Licensed Image Design](https://github.com/magento/adobe-stock-integration/wiki/Save-Licensed-Image-Design)
   * [Metadata Processing](https://github.com/magento/adobe-stock-integration/wiki/Technical-Design:-Images-metadata-processing)
+  * [MediaGalleryUi DataProvider](https://github.com/magento/adobe-stock-integration/wiki/MediaGalleryUi-DataProvider)
