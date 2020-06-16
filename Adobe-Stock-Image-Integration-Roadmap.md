@@ -84,7 +84,7 @@ Phase 5 - **Optimize Adobe Stock images to use on the website**
 * [User filters images by their keywords](https://github.com/magento/adobe-stock-integration/issues/725)
 * [User uses pagination to navigate through the images in Media Gallery](https://github.com/magento/adobe-stock-integration/issues/758) 
 * [User accesses Media Gallery from the Admin Panel main navigation](https://github.com/magento/adobe-stock-integration/issues/937)
-* User saves filters state as a grid view
+* [User saves filters state as a grid view](https://github.com/magento/adobe-stock-integration/issues/1485)
 
 # Phase 4
 ## Iteration 1 - Filter images used in Magento Storefront 
