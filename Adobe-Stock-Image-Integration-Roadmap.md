@@ -95,7 +95,8 @@ Phase 5 - **Optimize Adobe Stock images to use on the website**
 * [User sees warning when deleting image if it's used on storefront](https://github.com/magento/adobe-stock-integration/issues/1310)
 * [User deletes images in bulk from Media Gallery](https://github.com/magento/adobe-stock-integration/issues/461)  
 * [User filters images by the area they used in](https://github.com/magento/adobe-stock-integration/issues/1291)
-* [User finds image duplicates]()
+* [User finds image duplicates](https://github.com/magento/adobe-stock-integration/issues/1484)
+* [User manages ACL rules for Media Gallery]()
 
 
 # Phase 5
