@@ -102,7 +102,7 @@ MediaGalleryMetadata should be used in:
    - to update metadata in the image file when the metadata is edited on the frontend
  - MediaGalleryIntegration module to populate the fields of images uploaded outside of media gallery
 
-## Processing formats
+## Prototypes
 
 ### IPTC
 
@@ -147,5 +147,31 @@ Saving the metadata:
     fclose($file);
 
 ### XMP
+
+Reading:
+
+    $file = 'exif-data.jpeg';
+    
+    $content = file_get_contents($file);
+    
+    $xmpDataStart = strpos($content, '<x:xmpmeta');
+    $xmpDataEnd   = strpos($content, '</x:xmpmeta>');
+    
+    $xmpData = substr($content, $xmpDataStart, $xmpDataEnd - $xmpDataStart + 12);
+    
+    $xml = simplexml_load_string($xmpData);
+    $namespaces = $xml->getNamespaces(true);
+    
+    foreach ($namespaces as $prefix => $url) {
+        $xml->registerXPathNamespace($prefix, $url);
+    }
+    
+    $keywords = array_map(
+        function (SimpleXMLElement $element) { return (string) $element; },
+        $xml->xpath('//MicrosoftPhoto:LastKeywordXMP//rdf:li')
+    );
+    
+    $description = implode(' ', $xml->xpath('//dc:description//rdf:li'));
+    $title = implode(' ', $xml->xpath('//dc:title//rdf:li'));
 
 ### EXIF
