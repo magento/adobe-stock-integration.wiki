@@ -90,13 +90,14 @@ Phase 5 - **Optimize Adobe Stock images to use on the website**
 ## Iteration 1 - Filter images used in Magento Storefront 
 * [Magento extracts image meta data from file](https://github.com/magento/adobe-stock-integration/issues/1183)
 * [User edits image attributes in Media Gallery](https://github.com/magento/adobe-stock-integration/issues/724)
+* [User manages ACL rules for Media Gallery]()
 * [User sees entities where asset is used in](https://github.com/magento/adobe-stock-integration/issues/1292)
 * [User filters images that are not used in the content](https://github.com/magento/adobe-stock-integration/issues/1059)
 * [User sees warning when deleting image if it's used on storefront](https://github.com/magento/adobe-stock-integration/issues/1310)
 * [User deletes images in bulk from Media Gallery](https://github.com/magento/adobe-stock-integration/issues/461)  
 * [User filters images by the area they used in](https://github.com/magento/adobe-stock-integration/issues/1291)
 * [User finds image duplicates](https://github.com/magento/adobe-stock-integration/issues/1484)
-* [User manages ACL rules for Media Gallery]()
+
 
 
 # Phase 5
