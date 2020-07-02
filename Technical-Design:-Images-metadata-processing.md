@@ -10,87 +10,89 @@ MediaGalleryMetadata module should provide an ability to update the metadata sto
 
 ## API
 
-![image](https://user-images.githubusercontent.com/2028541/84306403-57afdd80-ab53-11ea-9199-a36b0a2194ff.png)
+![image](https://user-images.githubusercontent.com/2028541/86388389-a18c6f00-bc8c-11ea-96cc-724e6b810081.png)
 
 Two API service and one data interfaces should be introduced in the `Magento\MediaGalleryMetadataApi` module and implemented in `Magento\MediaGalleryMetadata` module.
 
 Data:
 
  - `MetadataInterface` extending `Magento\Framework\Api\ExtensibleDataInterface`
-   - `getKeywords(): array`
    - `getTitle(): string`
-   - `getDescription(): string` 
+   - `getDescription(): string`
+   - `getKeywords(): array`
 
 Services:
 
- - `ExtractMetadataInterace::execute(string $content): MetadataInterface` retrieve the metadata from the file content
- - `AddMetadataInterace::execute(string $content, MetadataInterface $metadata): string` update the metadata in the content
+ - `ExtractMetadataInterace::execute(string $path): MetadataInterface` retrieve the metadata from the file
+ - `AddMetadataInterace::execute(string $path, MetadataInterface $metadata): void` update the metadata in the file
 
 ## Exceptions
 
-`LocalizedException` should be thrown if the metadata cannot be retrieved or saved
+`ExtractMetadataInterace` does not throw any exceptions, empty metadata object is returned if metadata cannot be retrieved
+`LocalizedException` should be thrown by `AddMetadataInterace` if the metadata cannot be retrieved or saved
 
 ## Supported file formats
 
 Magento media gallery supports jpeg, gif and png formats
 
-JPEG images can have the metadata saved in EXIF, XMP and IPTC formats.
-
-PNG images can have the metadata saved in EXIF, XMP and IPTC formats.
-
-GIF images can have the metadata saved only in XMP format.
+ - JPEG images can have the metadata saved in EXIF, XMP and IPTC formats.
+ - PNG images can have the metadata saved in EXIF, XMP and IPTC formats.
+ - GIF images can have the metadata saved only in XMP format.
 
 ## Implementation
 
-The metadata reading/writing should work with the IIM/IPTC, XMP and EXIF file segments.
+The metadata reading/writing should work with the IPTC, XMP and EXIF file segments.
 
 ### Retrieving Metadata
 
-The metadata should be retrieved from the file segments in the following fallback order (the next segment should be used if all values cannot be found in the previous segment)
- - IIM/IPTC
- - XMP
- - EXIF
+The process of retrieving metadata from a file includes the following stages:
+ - `Extract Metadata Service` is running through all available metadata `Extractors` from the `Extractors Pool`
+ - Each `Extractor` is checking with it's `File Reader` if it can read the file
+ - If the file can be read, the `File Reader` is parsing the file into `Segment Objects` wrapping them into `File Object`
+ - `Extractor` then sends the `File Object` to all the available to this extractor `Segment Readers`
+ - Each `Segment Reader` is:
+    - Retrieving appropriate `Segment Object` from `File Object`
+    - Extracting metadata from `Segment Object` data and returning it as a `Metadata Object`
+ - `Extractor` accumulates the data received from the `Segment Readers` and as soon as all needed metadata fields are populated returns the `Metadata Object`
+ - `Extract Metadata Service` is accumulating the data received from the `Extractors` and as soon as all needed metadata fields are populated returns the `Metadata Object`
 
-To achieve that a `ReaderPool` class should be introduced providing access to readers for each format.
+Terms:
+ - "Extract Metadata Service" - `Magento\MediaGalleryMetadata\Model\ExtractMetadata`
+ - "Extractors Pool" - `Magento\MediaGalleryMetadataApi\Model\ExtractMetadataPool`
+ - "Extractor" - virtual type based on the `Magento\MediaGalleryMetadata\Model\File\ExtractMetadata`
+ - "File Reader" - `Magento\MediaGalleryMetadataApi\Model\FileReaderInterface`
+ - "Segment Reader" - `Magento\MediaGalleryMetadataApi\Model\MetadataReaderInterface`
+ - "File Object" - `Magento\MediaGalleryMetadataApi\Model\FileInterface`
+ - "Segment Object" - `Magento\MediaGalleryMetadataApi\Model\SegmentInterface`
+ - "Metadata Object" - `Magento\MediaGalleryMetadataApi\Api\Data\MetadataInterface`
 
-The readers for each segment should be added to the `ReaderPool` class using DI configuration:
- - `Reader\Iptc` class
- - `Reader\Xmp` class
- - `Reader\Exif` class
+#### Configuration
 
-![image](https://user-images.githubusercontent.com/2028541/84273243-587e4a80-ab26-11ea-93c2-4afc7d51f357.png)
+The `Extractor` can be created as a virtual type based on `Magento\MediaGalleryMetadata\Model\File\ExtractMetadata` class specifying the file reader and segment readers.
 
-Each reader should return all the metadata retrieved from the segment in an array format and should implement the internal `ReadMetadataInterface::execute(string $content): array`
-
-The `GetMetadataInterace` implementation should extract the values require for the `MetadataInterface` from the reader's response and call the next reader only if the required values were missing in the previous reader response.
-
-The sequence of readers should be configured by the keys of DI configuration:
-
-    <type name="Magento\MediaGalleryMetadata\Model\ReaderPool">
-        <arguments>
-            <argument name="readers" xsi:type="array">
-                <item name="10" xsi:type="object">Magento\MediaGalleryMetadata\Model\Reader\Iptc</item>
-                <item name="20" xsi:type="object">Magento\MediaGalleryMetadata\Model\Reader\Xmp</item>
-                <item name="30" xsi:type="object">Magento\MediaGalleryMetadata\Model\Reader\Exif</item>
-            </argument>
-        </arguments>
-    </type>
+The `Extractor` can be added to the `Extractors Pool` using DI configuration.
 
 ### Saving Metadata
 
-The metadata should be saved to the 3 segments/formats in the image file
- - IIM/IPTC
- - XMP
- - EXIF
+The process of retrieving metadata from a file includes the following stages:
+ - `Add Metadata Service` is running through all available `Metadata Updaters` from the `Metadata Updaters Pool`
+ - Each `Metadata Updater` is retrieving the `File Object` using `File Reader`
+ - Then `Metadata Updater` is calling all the `Segment Writers` passing the `File Object` and `Metadata Object`
+ - `Segment Writers` are adding the data from `Metadata Object` to the corresponding segment in the `File Object` and return the updated object
+ - After all the `Segment Writers` are done, the `File Object` is saved to the filesystem by the `File Writer`
 
-To achieve that a `WriterComposite` class should be introduced executing all the available writers and implementing the internal `AppendMetadataInterface::execute(string $content): string`.
+Terms:
+ - "Add Metadata Service" - `Magento\MediaGalleryMetadata\Model\AddMetadata`
+ - "Metadata Updaters Pool" - `Magento\MediaGalleryMetadataApi\Model\AddMetadataPool`
+ - "Metadata Updater" - virtual type based on the `Magento\MediaGalleryMetadata\Model\File\AddMetadata`
+ - "File Writer" - `Magento\MediaGalleryMetadataApi\Model\FileWriterInterface`
+ - "Segment Writer" - `Magento\MediaGalleryMetadataApi\Model\MetadataWriterInterface`
 
-The readers implementing `AppendMetadataInterface` for each segment should be added to the `WriterComposite` class using DI configuration:
- - `Writer\Iptc` class
- - `Writer\Xmp` class
- - `Writer\Exif` class
+#### Configuration
 
-![image](https://user-images.githubusercontent.com/2028541/84273295-69c75700-ab26-11ea-89c7-9206114159c9.png)
+The `Metadata Updater` can be created as a virtual type based on `Magento\MediaGalleryMetadata\Model\File\AddMetadata` class specifying the file reader, file writer and segment writers.
+
+The `Metadata Updater` can be added to the `Metadata Updaters Pool` using DI configuration.
 
 ## Integration
 
@@ -101,77 +103,3 @@ MediaGalleryMetadata should be used in:
    - to populate the fields of images uploaded from the media gallery
    - to update metadata in the image file when the metadata is edited on the frontend
  - MediaGalleryIntegration module to populate the fields of images uploaded outside of media gallery
-
-## Prototypes
-
-### IPTC
-
-IPTC standard: https://www.iptc.org/std/photometadata/specification/IPTC-PhotoMetadata
-
-We can use the `APP13` IPTC data of the image for reading and saving metadata.
-
-Reading the metadata:
-
-    $iptcHeaders = [
-        'title' => '2#005',
-        'headline' => '2#105',
-        'keywords' => '2#025'
-    ];
-    
-    getimagesize('image.jpg', $info);
-    $decodedMetadata = iptcparse($info['APP13']);
-    $keywords = $decodedMetadata[$iptcHeaders['keywords']];
-    $title = $decodedMetadata[$iptcHeaders['headline']];
-
-Saving the metadata:
-
-    $newTitle = 'New Title';
-    $length = strlen($newTitle);
-    $retval = chr(0x1C) . chr(2) . chr(substr($iptcHeaders['headline'], 2));
-    if($length < 0x8000) {
-        $retval .= chr($length >> 8) .  chr($length & 0xFF);
-    } else {
-        $retval .= chr(0x80) .
-            chr(0x04) .
-            chr(($length >> 24) & 0xFF) .
-            chr(($length >> 16) & 0xFF) .
-            chr(($length >> 8) & 0xFF) .
-            chr($length & 0xFF);
-    }
-    $data = $retval . $newTitle;
-    
-    $content = iptcembed($data, $filename);
-    
-    $file = fopen($filename, "wb");
-    fwrite($file, $content);
-    fclose($file);
-
-### XMP
-
-Reading:
-
-    $file = 'exif-data.jpeg';
-    
-    $content = file_get_contents($file);
-    
-    $xmpDataStart = strpos($content, '<x:xmpmeta');
-    $xmpDataEnd   = strpos($content, '</x:xmpmeta>');
-    
-    $xmpData = substr($content, $xmpDataStart, $xmpDataEnd - $xmpDataStart + 12);
-    
-    $xml = simplexml_load_string($xmpData);
-    $namespaces = $xml->getNamespaces(true);
-    
-    foreach ($namespaces as $prefix => $url) {
-        $xml->registerXPathNamespace($prefix, $url);
-    }
-    
-    $keywords = array_map(
-        function (SimpleXMLElement $element) { return (string) $element; },
-        $xml->xpath('//MicrosoftPhoto:LastKeywordXMP//rdf:li')
-    );
-    
-    $description = implode(' ', $xml->xpath('//dc:description//rdf:li'));
-    $title = implode(' ', $xml->xpath('//dc:title//rdf:li'));
-
-### EXIF
