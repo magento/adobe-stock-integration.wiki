@@ -56,6 +56,8 @@ The process of retrieving metadata from a file includes the following stages:
  - `Extractor` accumulates the data received from the `Segment Readers` and as soon as all needed metadata fields are populated returns the `Metadata Object`
  - `Extract Metadata Service` is accumulating the data received from the `Extractors` and as soon as all needed metadata fields are populated returns the `Metadata Object`
 
+![image](https://user-images.githubusercontent.com/2028541/86392545-883af100-bc93-11ea-989a-c6adabc2c703.png)
+
 Terms:
  - "Extract Metadata Service" - `Magento\MediaGalleryMetadata\Model\ExtractMetadata`
  - "Extractors Pool" - `Magento\MediaGalleryMetadataApi\Model\ExtractMetadataPool`
