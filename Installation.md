@@ -60,6 +60,7 @@ There are two options of installation that you can choose depending on your pref
 3.  Clone the [`adobe-stock-integration`](git@github.com:magento/adobe-stock-integration.git) repository into the appropriate directory inside `ext`:
 
     ```bash
+    git clone git@github.com:magento/adobe-ims.git ext/magento/adobe-ims
     git clone git@github.com:magento/adobe-stock-integration.git ext/magento/stock-integration
     ```
 
