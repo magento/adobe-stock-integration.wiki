@@ -24,6 +24,7 @@ There are two options of installation that you can choose depending on your pref
     ```bash
     modman init
     modman clone git@github.com:magento/adobe-stock-integration.git
+    modman clone git@github.com:magento/adobe-ims.git
     ```
 
 4. Install the Adobe Stock PHP SDK (required dependency) `adobe/stock-api-libphp` via composer
