@@ -19,11 +19,9 @@ Phase 4 - **Manage images in Media Gallery**
 2. Filter images used in the content space
 3. Filter images used in catalog space 
 
-Phase 5 - **Optimize Adobe Stock images to use on the website**
+Phase 5 - **Optimize Adobe Stock images to use on the website and allow different level of access to the media gallery for different user roles**
 1. Programmatically generate web optimized image rendition based on configuration parameters  
-2. Programmatically generate image source set
-3. User creates image rendition for individual images 
-2. User selects image rendition to use inside the content on a particular breakpoint
+2. Manage ACL rules for Media Gallery
 
 # Phase 1 
 
@@ -86,11 +84,9 @@ Phase 5 - **Optimize Adobe Stock images to use on the website**
 * [User accesses Media Gallery from the Admin Panel main navigation](https://github.com/magento/adobe-stock-integration/issues/937)
 * [User saves filters state as a grid view](https://github.com/magento/adobe-stock-integration/issues/1485)
 
-# Phase 4
-## Iteration 1 - Filter images used in Magento Storefront 
+# Phase 4 
 * [Magento extracts image meta data from file](https://github.com/magento/adobe-stock-integration/issues/1183)
 * [User edits image attributes in Media Gallery](https://github.com/magento/adobe-stock-integration/issues/724)
-* [User manages ACL rules for Media Gallery]()
 * [User sees entities where asset is used in](https://github.com/magento/adobe-stock-integration/issues/1292)
 * [User filters images that are not used in the content](https://github.com/magento/adobe-stock-integration/issues/1059)
 * [User sees warning when deleting image if it's used on storefront](https://github.com/magento/adobe-stock-integration/issues/1310)
@@ -98,20 +94,7 @@ Phase 5 - **Optimize Adobe Stock images to use on the website**
 * [User filters images by the area they used in](https://github.com/magento/adobe-stock-integration/issues/1291)
 * [User finds image duplicates](https://github.com/magento/adobe-stock-integration/issues/1484)
 
-
-
 # Phase 5
-## Iteration 1 - Programmatically generate web optimized image rendition based on configuration parameters 
-* [User sets the image rendition parameters for all breakpoints](https://github.com/magento/adobe-stock-integration/issues/1287)
-* [User inserts image rendition to the content with text area + Insert image button](https://github.com/magento/adobe-stock-integration/issues/1286)
-* [User inserts image rendition to the content with TinyMCE](https://github.com/magento/adobe-stock-integration/issues/1289)
-* [User inserts image rendition to the content with Page Builder]
-## Iteration 2 - Programmatically generate image source set
-* [User sets the image rendition parameters separately for each breakpoint](https://github.com/magento/adobe-stock-integration/issues/1290)
-* [User inserts image source set to the content with text area + Insert image button]
-* [User inserts image source set to the content with TinyMCE]
-* [User inserts image source set to the content with Page Builder]
-## Iteration 3 - User creates image rendition for individual images and selects a rendition to use on each breakpoint 
-* [User creates image renditions for particular image](https://github.com/magento/adobe-stock-integration/issues/894) 
-* [User selects image rendition to use in the content](https://github.com/magento/adobe-stock-integration/issues/900)
-* [Images are processed and served by external services](https://github.com/magento/adobe-stock-integration/issues/893) 
+  
+* [User inserts image rendition to the content](https://github.com/magento/adobe-stock-integration/issues/1286)
+* [User manages ACL rules for Media Gallery](https://github.com/magento/adobe-stock-integration/issues/1485)
