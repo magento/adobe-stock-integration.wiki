@@ -12,9 +12,9 @@ In order to use Adobe APIs you need to have an [adobe.com](https://adobe.com) ac
 
 ![image](https://user-images.githubusercontent.com/2028541/81056444-75d64e00-8ec2-11ea-9f14-af7058c58e48.png)
 
-4. Select **"Creative Cloud" -> "Creative SDK"** service. Do not select "Adobe Stock" service as it's a legacy limited API.
+4. Select **"Creative Cloud" -> "Adobe Stock"** service.
 
-![image](https://user-images.githubusercontent.com/2028541/81056673-d49bc780-8ec2-11ea-9469-34ee8e2fc960.png)
+![image](https://user-images.githubusercontent.com/2028541/95463239-73e05180-0970-11eb-84fb-cb2178dfd128.png)
 
 5. Select **"Oauth 2.0 Web"** platform
 
