@@ -17,4 +17,8 @@
 | 1.0.2-develop   | 1.0.2-master | 1.0.2-release | 2.3.6           |
 | 1.0-develop     | 1.0-master   | N/A           | 2.3.X           |
 | 2.0.0-develop   | 2.0.0-master | 2.0.0-release | 2.4.0           |
-| 2.0-develop     | 2.0-master   | N/A           | 2.4.X           |
+| 2.0-develop     | 2.0-master   | N/A           | 2.4.1.X         |
+|                 | 2.1.0-master | 2.1.0-release | 2.4.1           |
+| 2.1-develop     | 2.1-master   | N/A           | 2.4.X           |
+|                 | 2.1.1-master | N/A           | 2.4.2           |
+| 2.2-develop     | 2.2-master   | N/A           | 2.5.X           |
