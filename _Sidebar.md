@@ -6,7 +6,6 @@
 
 ### Contact us
  - [**#adobe-stock** channel in Slack](https://opensource.magento.com/slack)
- - [Weekly Public Meeting, Tuesday, 17:00 Dublin time](https://github.com/magento/adobe-stock-integration/wiki/Weekly-Public-Meeting)
  - [Project Maintainers (Contact Us)](https://github.com/magento/adobe-stock-integration/wiki/Maintainers)
 
 ### Project Roadmap
