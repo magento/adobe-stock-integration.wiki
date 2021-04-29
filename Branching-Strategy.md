@@ -10,5 +10,6 @@
 | 2.4.0           | 2.0.0-develop      | 2.0.0          |
 | 2.4.1           | 2.1.0-develop      | 2.1.0-release          |
 | 2.4.2           | 2.1.1-develop      | 2.1.1          |
+| 2.4.3           | 2.1.2-develop      | 2.1.2          |
 | **2.4.x**       | **develop**        | N/A            |
 | 2.5.0           | future-develop     | N/A            |
